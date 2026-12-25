@@ -1,0 +1,269 @@
+# nice-to-meet-you | greetings | Nice to meet you | រីករាយដែលបានស្គាល់អ្នក | Say hello, share your name and end a first chat politely. | សួស្តី ប្រាប់ឈ្មោះ និងលាគ្នាដោយគួរសម។
+~ I'm ... from ...
+~ Nice to meet you. I'm ...
+? You meet a new classmate. How do you introduce yourself?
+1 Hi, I'm Dara. I'm from Phnom Penh. Nice to meet you.
+2 Hi, my name is Dara, but you can call me Da. I'm from Phnom Penh. Where are you from?
+3 Hey, I don't think we've met. I'm Dara. I'm from Phnom Penh, but I live here now. How about you?
+? A friend asks, "How's it going?" What do you say?
+1 I'm good, thanks. And you?
+2 Not bad, thanks. A little busy this week. How about you?
+3 Pretty good, thanks! Work's been busy, but I can't complain. How are things with you?
+introduce|/ˌɪn.trəˈdjuːs/|verb|to tell people someone's name when they meet for the first time|ណែនាំ (ឱ្យស្គាល់)|Let me *introduce* myself. I'm Sokha.|A: Do you two know each other?|B: No, we don't. Can you introduce us?|introduce yourself; introduce a friend||name; meet||Say "introduce me to your friend", not "introduce me your friend".|និយាយ "introduce me to your friend" មិនមែន "introduce me your friend" ទេ។|ខ្ញុំសូមណែនាំខ្លួន។ ខ្ញុំឈ្មោះសុខា។
+Nice to meet you.|/ˌnaɪs tə ˈmiːt ju/|phrase|a friendly thing to say when you meet someone for the first time|រីករាយដែលបានជួបអ្នក|Hi, I'm Lina. *Nice to meet you*.|A: Hi, I'm Tom, from the office next door.|B: Nice to meet you, Tom. I'm Srey.|really nice to meet you; nice to meet you too|Good to meet you.|hello; name||Use it only the first time. After that, say "Nice to see you."|ប្រើតែពេលជួបគ្នាលើកដំបូង។ លើកក្រោយនិយាយ "Nice to see you."|សួស្តី ខ្ញុំឈ្មោះលីណា។ រីករាយដែលបានជួបអ្នក។
+How's it going?|/ˌhaʊz ɪt ˈɡəʊ.ɪŋ/|phrase|a relaxed way to ask "How are you?"|យ៉ាងម៉េចដែរ?|Hey, Ben! *How's it going?*|A: Hey! How's it going?|B: Not bad, thanks. You?|Hey, how's it going?|How are you?; How are things?|hello; fine|informal|People expect a short answer such as "Good, thanks."|គេរំពឹងចម្លើយខ្លី ដូចជា "Good, thanks."|ហេ បេន! យ៉ាងម៉េចដែរ?
+call me|/ˈkɔːl mi/|phrase|use this name when you talk to me|ហៅខ្ញុំថា|My name is Samnang, but you can *call me* Sam.|A: Is it Alexander?|B: Yes, but please call me Alex.|just call me; you can call me||name; nickname||Do not add "as": say "Call me Sam", not "Call me as Sam".|កុំបន្ថែម "as"៖ និយាយ "Call me Sam" មិនមែន "Call me as Sam" ទេ។|ខ្ញុំឈ្មោះសំណាង ប៉ុន្តែអ្នកអាចហៅខ្ញុំថា សំ។
+nickname|/ˈnɪk.neɪm/|noun|a short or friendly name that people use for you|ឈ្មោះហៅក្រៅ|Everyone uses my *nickname*, Nita.|A: Is Mimi your real name?|B: No, it's my nickname. My real name is Molika.|have a nickname; childhood nickname||first name; surname||||គ្រប់គ្នាហៅខ្ញុំតាមឈ្មោះក្រៅថា នីតា។
+Where are you from?|/ˌweər ə ju ˈfrɒm/|question|a question about someone's country or home town|អ្នកមកពីណា?|I like your accent. *Where are you from?*|A: Where are you from?|B: I'm from Siem Reap. How about you?|where are you from originally|What part of the world are you from?|country; home town||Answer with "I'm from", not "I come from in".|ឆ្លើយថា "I'm from..." មិនមែន "I come from in..." ទេ។|ខ្ញុំចូលចិត្តសូរសៀងរបស់អ្នក។ តើអ្នកមកពីណា?
+How about you?|/ˌhaʊ əˌbaʊt ˈjuː/|question|used to ask the same question back|ចុះអ្នកវិញ?|I'm fine, thanks. *How about you?*|A: I live near the river. How about you?|B: I live near the market.||What about you?; And you?|ask; answer||This one short question keeps a chat going.|សំណួរខ្លីមួយនេះជួយឱ្យការសន្ទនាបន្តទៅមុខ។|ខ្ញុំសុខសប្បាយ អរគុណ។ ចុះអ្នកវិញ?
+see you later|/ˌsiː ju ˈleɪ.tə/|phrase|goodbye, to someone you will meet again|ជួបគ្នាពេលក្រោយ|I have to go now. *See you later*!|A: My bus is here. See you later!|B: Bye! See you tomorrow.|see you soon; see you tomorrow|See you.; Bye for now.|goodbye; leave|informal|||ខ្ញុំត្រូវទៅហើយ។ ជួបគ្នាពេលក្រោយ!
+Long time no see.|/ˌlɒŋ taɪm nəʊ ˈsiː/|phrase|said to a person you have not seen for a long time|ខានជួបគ្នាយូរហើយ|Wow, Vuthy! *Long time no see*!|A: Hey, long time no see!|B: I know! It's been almost a year.||It's been a while.|old friend; meet again|informal|||អូ វុទ្ធី! ខានជួបគ្នាយូរហើយ!
+excuse me|/ɪkˈskjuːz mi/|phrase|a polite way to start talking to someone you do not know|សុំទោស (ពេលចង់សួរ ឬហៅ)|*Excuse me*, is this seat free?|A: Excuse me, are you Mr Kim?|B: Yes, I am. Hello!|excuse me, sir; excuse me, could you||sorry; polite||Use "excuse me" before you ask. Use "sorry" after a mistake.|ប្រើ "excuse me" មុនពេលសួរ។ ប្រើ "sorry" ក្រោយពេលធ្វើខុស។|សុំទោស កៅអីនេះទំនេរទេ?
+live|/lɪv/|verb|to have your home in a place|រស់នៅ|I *live* in a small town near the sea.|A: Where do you live?|B: I live in Battambang with my parents.|live in; live near; live with||home; address||Say "I live in Kampot", not "I live at Kampot".|និយាយ "I live in Kampot" មិនមែន "I live at Kampot" ទេ។|ខ្ញុំរស់នៅទីក្រុងតូចមួយក្បែរសមុទ្រ។
+speak|/spiːk/|verb|to use a language or your voice|និយាយ|I *speak* Khmer and a little English.|A: Do you speak English?|B: A little. Can you speak slowly, please?|speak English; speak slowly|talk|language; say||Say "I speak English", not "I speak in English" when you mean you know the language.|បើចេះភាសានោះ ត្រូវនិយាយ "I speak English" មិនមែន "I speak in English" ទេ។|ខ្ញុំនិយាយភាសាខ្មែរ និងអង់គ្លេសបន្តិចបន្តួច។
+a little|/ə ˈlɪt.əl/|phrase|a small amount; not much|បន្តិចបន្តួច|I understand *a little* French.|A: Are you nervous?|B: Yes, a little.|a little bit; a little English|a bit|not much; some||||ខ្ញុំយល់ភាសាបារាំងបន្តិចបន្តួច។
+friendly|/ˈfrend.li/|adjective|kind and easy to talk to|រួសរាយ|The people here are very *friendly*.|A: What's your new teacher like?|B: She's really friendly. She smiles a lot.|friendly people; a friendly smile|kind; warm|polite; nice||"Friendly" is an adjective. Say "in a friendly way", not "He spoke friendly".|"Friendly" ជាគុណនាម។ និយាយ "in a friendly way" មិនមែន "He spoke friendly" ទេ។|មនុស្សនៅទីនេះរួសរាយណាស់។
+Take care.|/ˌteɪk ˈkeə/|phrase|a kind way to say goodbye|ថែរក្សាខ្លួនផង|It was good to see you. *Take care*!|A: I'm going home now.|B: OK. Take care, and say hi to your mum!|take care of yourself|Look after yourself.|goodbye; health||||រីករាយដែលបានជួបអ្នក។ ថែរក្សាខ្លួនផង!
+
+# my-day | daily-life | My day | ថ្ងៃរបស់ខ្ញុំ | Talk about what you do from morning to night. | និយាយអំពីអ្វីដែលអ្នកធ្វើពីព្រឹកដល់យប់។
+~ I usually ... at ...
+~ After work, I ...
+? What do you usually do in the morning?
+1 I wake up at six. I have breakfast. Then I go to work.
+2 I usually wake up at six, take a shower and have breakfast. Then I leave home at seven.
+3 I'm up at around six most days. I grab a quick breakfast, and I'm out of the house by seven.
+? What do you do after work or school?
+1 I go home and cook dinner. Then I watch TV.
+2 After work, I get home at six and make dinner. Then I relax with my family.
+3 Honestly, I just want to relax. I make dinner, chat with my family and go to bed early if I can.
+wake up|/ˌweɪk ˈʌp/|phrasal verb|to stop sleeping|ភ្ញាក់ពីគេង|I *wake up* at six every day.|A: What time do you wake up?|B: Around six. My phone wakes me up.|wake up early; wake up late||alarm; sleep||"Wake up" is opening your eyes. "Get up" is leaving the bed.|"Wake up" គឺបើកភ្នែកភ្ញាក់។ "Get up" គឺក្រោកចេញពីគ្រែ។|ខ្ញុំភ្ញាក់ពីគេងម៉ោងប្រាំមួយរាល់ថ្ងៃ។
+get up|/ˌɡet ˈʌp/|phrasal verb|to leave your bed after sleeping|ក្រោកពីដំណេក|On Sundays, I *get up* late.|A: Are you still in bed?|B: Yes, but I'm getting up now!|get up early; get up at seven||wake up; bed||||នៅថ្ងៃអាទិត្យ ខ្ញុំក្រោកយឺត។
+take a shower|/ˌteɪk ə ˈʃaʊ.ə/|phrase|to wash your body under water|ងូតទឹក|I always *take a shower* before breakfast.|A: Are you ready to go?|B: Almost. I just need to take a shower.|take a quick shower; take a hot shower|have a shower|bathroom; soap||British speakers often say "have a shower".|ជនជាតិអង់គ្លេសច្រើននិយាយ "have a shower"។|ខ្ញុំតែងតែងូតទឹកមុនអាហារពេលព្រឹក។
+get dressed|/ˌɡet ˈdrest/|phrase|to put on your clothes|ស្លៀកពាក់|I *get dressed* and leave the house at seven.|A: Hurry up! We're late.|B: One minute! I'm getting dressed.|get dressed quickly|put on clothes|clothes; wear||Say "I get dressed", not "I dress up". "Dress up" means wear special clothes.|និយាយ "I get dressed" មិនមែន "I dress up" ទេ។ "Dress up" គឺស្លៀកពាក់ពិសេស។|ខ្ញុំស្លៀកពាក់ ហើយចេញពីផ្ទះម៉ោងប្រាំពីរ។
+have breakfast|/ˌhæv ˈbrek.fəst/|phrase|to eat your morning meal|ញ៉ាំអាហារពេលព្រឹក|We *have breakfast* together at half past six.|A: Did you have breakfast?|B: Yes, I had rice and eggs.|have a big breakfast; have breakfast early|eat breakfast|lunch; dinner||No "a" or "the": say "have breakfast", not "have a breakfast".|គ្មាន "a" ឬ "the"៖ និយាយ "have breakfast"។|យើងញ៉ាំអាហារពេលព្រឹកជាមួយគ្នានៅម៉ោងប្រាំមួយកន្លះ។
+go to work|/ˌɡəʊ tə ˈwɜːk/|phrase|to travel to the place where you do your job|ទៅធ្វើការ|I *go to work* by motorbike.|A: How do you go to work?|B: By bus. It takes thirty minutes.|go to work early; go to work by bus||office; job||No "the": say "go to work", not "go to the work".|គ្មាន "the"៖ និយាយ "go to work" មិនមែន "go to the work" ទេ។|ខ្ញុំទៅធ្វើការដោយម៉ូតូ។
+get home|/ˌɡet ˈhəʊm/|phrase|to arrive at your house|មកដល់ផ្ទះ|I usually *get home* at six.|A: Call me when you get home.|B: OK, I will.|get home late; get home safely|arrive home|house; leave||No "to": say "get home", not "get to home".|គ្មាន "to"៖ និយាយ "get home" មិនមែន "get to home" ទេ។|ជាធម្មតាខ្ញុំមកដល់ផ្ទះម៉ោងប្រាំមួយ។
+make dinner|/ˌmeɪk ˈdɪn.ə/|phrase|to prepare the evening meal|ធ្វើអាហារពេលល្ងាច|My brother and I *make dinner* on Fridays.|A: Can you make dinner tonight?|B: Sure. How about noodles?|make dinner for the family|cook dinner|kitchen; meal||||បងប្អូនប្រុសខ្ញុំ និងខ្ញុំធ្វើអាហារពេលល្ងាចរាល់ថ្ងៃសុក្រ។
+do the dishes|/ˌduː ðə ˈdɪʃ.ɪz/|phrase|to wash the plates and cups after a meal|លាងចាន|You cooked, so I'll *do the dishes*.|A: Whose turn is it to do the dishes?|B: Mine. I'll do them now.|help do the dishes|wash the dishes; do the washing-up (UK)|sink; plate||Say "do the dishes", not "make the dishes".|និយាយ "do the dishes" មិនមែន "make the dishes" ទេ។|អ្នកបានចម្អិនហើយ ដូច្នេះខ្ញុំលាងចាន។
+do the laundry|/ˌduː ðə ˈlɔːn.dri/|phrase|to wash clothes|បោកខោអាវ|I *do the laundry* every Saturday.|A: What are you doing this morning?|B: I have to do the laundry. I have no clean shirts!|do my laundry|wash clothes|dirty; clean||||ខ្ញុំបោកខោអាវរៀងរាល់ថ្ងៃសៅរ៍។
+relax|/rɪˈlæks/|verb|to rest and feel calm|សម្រាក លំហែ|I *relax* with some music after dinner.|A: Any plans tonight?|B: No, I just want to stay home and relax.|relax at home; time to relax|rest; take it easy|calm; tired||||ខ្ញុំសម្រាកស្តាប់តន្ត្រីក្រោយអាហារពេលល្ងាច។
+go to bed|/ˌɡəʊ tə ˈbed/|phrase|to get into bed to sleep|ចូលគេង|I *go to bed* at ten on work nights.|A: You look sleepy.|B: I am. I went to bed at two!|go to bed early; go to bed late||sleep; night||No "the": say "go to bed".|គ្មាន "the"៖ និយាយ "go to bed"។|ខ្ញុំចូលគេងម៉ោងដប់ នៅយប់ដែលស្អែកត្រូវធ្វើការ។
+usually|/ˈjuː.ʒu.ə.li/|adverb|on most days or most times|ជាធម្មតា|I *usually* walk to school.|A: Do you usually eat lunch here?|B: Yes, almost every day.|I usually; not usually|most of the time|always; sometimes||Put it before the main verb: "I usually eat", but after "be": "I am usually tired".|ដាក់មុខកិរិយាស័ព្ទ៖ "I usually eat" ប៉ុន្តែដាក់ក្រោយ "be"៖ "I am usually tired"។|ជាធម្មតាខ្ញុំដើរទៅសាលា។
+early|/ˈɜː.li/|adverb|before the normal or planned time|ព្រលឹម មុនម៉ោង|I'm tired because I woke up *early*.|A: The meeting is at nine.|B: Let's go early and get coffee first.|too early; early in the morning||late; on time||||ខ្ញុំហត់ព្រោះខ្ញុំភ្ញាក់ពីព្រលឹម។
+busy|/ˈbɪz.i/|adjective|having a lot of things to do|រវល់|I'm *busy* today, but I'm free tomorrow.|A: Are you busy right now?|B: A bit. Can I call you in ten minutes?|a busy day; busy with work||free; work||Say "I'm busy with work", not "I'm busy for work".|និយាយ "I'm busy with work" មិនមែន "I'm busy for work" ទេ។|ថ្ងៃនេះខ្ញុំរវល់ ប៉ុន្តែស្អែកខ្ញុំទំនេរ។
+
+# my-family | family | My family | គ្រួសាររបស់ខ្ញុំ | Describe the people close to you. | ពណ៌នាអំពីមនុស្សជិតស្និទ្ធរបស់អ្នក។
+~ I have ... brothers and ...
+~ I take after my ...
+? Tell me about your family.
+1 I have one brother and two sisters. We live with our parents.
+2 There are six people in my family. I have an older brother and two younger sisters. We get along well.
+3 I come from a pretty big family. I'm the second of four kids, and I'm really close to my older brother.
+? Who are you close to in your family? Why?
+1 I'm close to my mother. She is kind.
+2 I'm very close to my grandmother because she looked after me when I was small.
+3 I'd say my grandmother. She raised me while my parents were at work, so I tell her everything.
+parents|/ˈpeə.rənts/|noun|your mother and father|ឪពុកម្តាយ|My *parents* have a small shop.|A: Do you live with your parents?|B: Yes, and my grandmother too.|my parents; live with my parents|mum and dad|mother; father||"Parents" means only mother and father. Use "relatives" for other family.|"Parents" មានន័យតែឪពុកម្តាយ។ សាច់ញាតិផ្សេងទៀតប្រើ "relatives"។|ឪពុកម្តាយខ្ញុំមានហាងតូចមួយ។
+siblings|/ˈsɪb.lɪŋz/|noun|brothers and sisters|បងប្អូនបង្កើត|I have three *siblings*: two brothers and a sister.|A: Do you have any siblings?|B: Yes, one younger sister.|have siblings; older sibling|brothers and sisters|brother; sister||In daily speech, "brothers and sisters" is also very common.|ក្នុងការនិយាយប្រចាំថ្ងៃ គេក៏ប្រើ "brothers and sisters" ញឹកញាប់ដែរ។|ខ្ញុំមានបងប្អូនបីនាក់៖ ប្រុសពីរ និងស្រីម្នាក់។
+older brother|/ˌəʊl.də ˈbrʌð.ə/|noun|a brother who was born before you|បងប្រុស|My *older brother* works in a bank.|A: Who's that in the photo?|B: That's my older brother, Rith.|my older brother; two older brothers|big brother|younger brother; older sister||English has no single word like "បង". Say "older brother" or "older sister".|ភាសាអង់គ្លេសគ្មានពាក្យតែមួយសម្រាប់ "បង" ទេ។ និយាយ "older brother" ឬ "older sister"។|បងប្រុសខ្ញុំធ្វើការនៅធនាគារ។
+relatives|/ˈrel.ə.tɪvz/|noun|all the people in your family, such as uncles and cousins|សាច់ញាតិ|We visit our *relatives* at Khmer New Year.|A: Is your family coming to the wedding?|B: Yes, all my relatives will be there.|visit relatives; close relatives|family members|uncle; aunt||||យើងទៅលេងសាច់ញាតិនៅពេលចូលឆ្នាំខ្មែរ។
+cousin|/ˈkʌz.ən/|noun|a child of your uncle or aunt|បងប្អូនជីដូនមួយ|My *cousin* is the same age as me.|A: Is she your sister?|B: No, she's my cousin.|first cousin; older cousin||uncle; aunt||Use "cousin" for both men and women.|ប្រើ "cousin" ទាំងបុរស និងស្ត្រី។|បងប្អូនជីដូនមួយរបស់ខ្ញុំមានអាយុស្មើខ្ញុំ។
+husband|/ˈhʌz.bənd/|noun|the man that a person is married to|ប្តី|Her *husband* is a doctor.|A: What does your husband do?|B: He's a teacher.|my husband; ex-husband||wife; married||||ប្តីរបស់នាងជាគ្រូពេទ្យ។
+wife|/waɪf/|noun|the woman that a person is married to|ប្រពន្ធ ភរិយា|His *wife* speaks three languages.|A: Is your wife at home?|B: No, she's still at work.|my wife; husband and wife||husband; married||The plural is "wives".|ពហុវចនៈគឺ "wives"។|ប្រពន្ធរបស់គាត់និយាយបានបីភាសា។
+married|/ˈmær.id/|adjective|having a husband or wife|រៀបការហើយ|They've been *married* for ten years.|A: Are you married?|B: No, I'm single.|get married; married to||single; wedding||Say "married to someone", not "married with someone".|និយាយ "married to someone" មិនមែន "married with someone" ទេ។|ពួកគេរៀបការបានដប់ឆ្នាំហើយ។
+single|/ˈsɪŋ.ɡəl/|adjective|not married and not in a relationship|នៅលីវ|My sister is *single* and very happy.|A: Is your friend single?|B: No, he has a girlfriend.|stay single; still single||married; relationship||||បងស្រីខ្ញុំនៅលីវ ហើយសប្បាយចិត្តណាស់។
+get along|/ˌɡet əˈlɒŋ/|phrasal verb|to have a friendly relationship|ចុះសម្រុងគ្នា|My sister and I *get along* really well.|A: Do you get along with your brother?|B: Now, yes. When we were kids, no!|get along well; get along with|get on (UK)|friend; argue||Add "with" before a person: "I get along with him".|បន្ថែម "with" មុនឈ្មោះមនុស្ស៖ "I get along with him"។|បងស្រីខ្ញុំ និងខ្ញុំចុះសម្រុងគ្នាល្អណាស់។
+look after|/ˌlʊk ˈɑːf.tə/|phrasal verb|to take care of someone or something|មើលថែ|I *look after* my little brother on Saturdays.|A: Can you come out tonight?|B: Sorry, I have to look after my nephew.|look after children; look after yourself|take care of|baby; help||"Look after" is care. "Look for" is to search.|"Look after" គឺមើលថែ។ "Look for" គឺស្វែងរក។|ខ្ញុំមើលប្អូនប្រុសខ្ញុំនៅថ្ងៃសៅរ៍។
+grow up|/ˌɡrəʊ ˈʌp/|phrasal verb|to change from a child to an adult|ធំដឹងក្តី ធំឡើង|I *grew up* in a village near Takeo.|A: Where did you grow up?|B: In Kampot, by the river.|grow up in; grow up together||child; adult||People "grow up". Rice and plants just "grow".|មនុស្ស "grow up"។ ស្រូវ និងរុក្ខជាតិ ប្រើតែ "grow"។|ខ្ញុំធំឡើងនៅភូមិមួយក្បែរតាកែវ។
+take after|/ˌteɪk ˈɑːf.tə/|phrasal verb|to look or act like an older family member|ដូច (ឪពុក ម្តាយ ឬជីដូនជីតា)|I *take after* my mum. We both talk a lot.|A: You're so tall!|B: Yes, I take after my dad.|take after my father|be like|look like; same||Use it only for older people in your family.|ប្រើសម្រាប់តែសមាជិកគ្រួសារដែលចាស់ជាងអ្នក។|ខ្ញុំដូចម្តាយខ្ញុំ។ យើងទាំងពីរនិយាយច្រើន។
+close to|/ˈkləʊs tə/|phrase|having a strong, loving relationship with someone|ស្និទ្ធស្នាលនឹង|I'm very *close to* my grandmother.|A: Do you talk to your sister a lot?|B: Every day. I'm really close to her.|very close to; close to my family||trust; love||Here "close" ends with an "s" sound. The verb "close" ends with a "z" sound.|"Close" នៅទីនេះបញ្ចប់ដោយសំឡេង "s"។ កិរិយាស័ព្ទ "close" បញ្ចប់ដោយសំឡេង "z"។|ខ្ញុំស្និទ្ធស្នាលនឹងជីដូនខ្ញុំណាស់។
+kids|/kɪdz/|noun|children|កូនៗ ក្មេងៗ|They have two *kids*, a boy and a girl.|A: Do you have kids?|B: Yes, two. They're five and eight.|have kids; young kids|children|baby; teenager|informal|||ពួកគេមានកូនពីរនាក់ ប្រុសម្នាក់ និងស្រីម្នាក់។
+
+# eating-out | food | Eating out | ញ៉ាំអាហារក្រៅផ្ទះ | Order food, say what you like and pay the bill. | កុម្ម៉ង់អាហារ ប្រាប់អ្វីដែលអ្នកចូលចិត្ត និងបង់ប្រាក់។
+~ Can I have ..., please?
+~ I'll have the ...
+? You are at a restaurant. What do you say to order?
+1 Can I have fried rice and water, please?
+2 Hi, I'll have the fried rice with chicken, please. Not too spicy. And an iced tea.
+3 Could I get the fried rice, please? Can you make it less spicy? And I'll have an iced tea with that.
+? What is your favourite food?
+1 My favourite food is noodles. It is delicious.
+2 I love fish amok. It's a Cambodian dish with coconut milk. It isn't very spicy.
+3 It has to be my mum's fish amok. It's creamy, a little sweet, and nobody makes it like she does.
+hungry|/ˈhʌŋ.ɡri/|adjective|wanting to eat|ឃ្លាន|I'm *hungry*. Let's get some lunch.|A: Are you hungry?|B: Yes! I didn't have breakfast.|really hungry; get hungry|starving (very hungry)|thirsty; full||Say "I'm hungry", not "I have hungry".|និយាយ "I'm hungry" មិនមែន "I have hungry" ទេ។|ខ្ញុំឃ្លាន។ តោះទៅញ៉ាំអាហារថ្ងៃត្រង់។
+thirsty|/ˈθɜː.sti/|adjective|wanting to drink|ស្រេកទឹក|It's so hot. I'm really *thirsty*.|A: Do you want some water?|B: Yes, please. I'm so thirsty.|feel thirsty; really thirsty||drink; water||||ក្តៅណាស់។ ខ្ញុំស្រេកទឹកខ្លាំង។
+menu|/ˈmen.juː/|noun|the list of food and drinks at a restaurant|បញ្ជីមុខម្ហូប|Could we see the *menu*, please?|A: Here's the menu.|B: Thank you. We need a few minutes.|look at the menu; lunch menu||order; dish||||យើងសុំមើលបញ្ជីមុខម្ហូបបានទេ?
+order|/ˈɔː.də/|verb|to ask for food or drinks in a restaurant|កុម្ម៉ង់|Are you ready to *order*?|A: What did you order?|B: Noodle soup and an iced coffee.|ready to order; order food|ask for|menu; waiter||No "for": say "I ordered noodles", not "I ordered for noodles".|គ្មាន "for"៖ និយាយ "I ordered noodles" មិនមែន "I ordered for noodles" ទេ។|តើអ្នកត្រៀមកុម្ម៉ង់ហើយឬនៅ?
+I'll have...|/aɪl ˈhæv/|phrase|used to say what you want to eat or drink|ខ្ញុំយក... (ពេលកុម្ម៉ង់)|*I'll have* the chicken curry, please.|A: What would you like?|B: I'll have the grilled fish, please.|I'll have the; I'll have a coffee|I'd like...; Can I get...?|order; please||"I'll have" sounds more natural than "I want" when you order.|ពេលកុម្ម៉ង់ "I'll have" ស្តាប់ទៅធម្មជាតិជាង "I want"។|ខ្ញុំយកការីសាច់មាន់។
+delicious|/dɪˈlɪʃ.əs/|adjective|tasting very good|ឆ្ងាញ់|This soup is *delicious*!|A: How's your food?|B: It's delicious. Try some!|absolutely delicious; delicious food|tasty; really good|taste; flavour||Say "really delicious" or "absolutely delicious", not "very delicious".|និយាយ "really delicious" ឬ "absolutely delicious" មិនមែន "very delicious" ទេ។|ស៊ុបនេះឆ្ងាញ់ណាស់!
+spicy|/ˈspaɪ.si/|adjective|having a hot, strong taste, like chilli|ហឹរ|I love *spicy* food.|A: Is this dish spicy?|B: Just a little. You'll be fine.|spicy food; too spicy|hot|chilli; sweet||||ខ្ញុំចូលចិត្តអាហារហឹរ។
+sour|/ˈsaʊ.ə/|adjective|having a sharp taste, like lemon|ជូរ|The mango is a bit *sour*, but I like it.|A: How's the soup?|B: It's sour and a little sweet.|sour soup; taste sour||sweet; lemon||||ស្វាយនេះជូរបន្តិច ប៉ុន្តែខ្ញុំចូលចិត្ត។
+full|/fʊl/|adjective|having eaten enough|ឆ្អែត|No more for me, thanks. I'm *full*.|A: Would you like some more rice?|B: No, thank you. I'm full.|really full; so full|stuffed (informal)|hungry; enough||||ខ្ញុំមិនយកទៀតទេ អរគុណ។ ខ្ញុំឆ្អែតហើយ។
+dessert|/dɪˈzɜːt/|noun|sweet food that you eat after a meal|បង្អែម|Let's share a *dessert*.|A: Do you want dessert?|B: Yes! The banana cake looks good.|have dessert; for dessert|something sweet|cake; ice cream||Not "desert" (/ˈdez.ət/), which is a dry, sandy place.|កុំច្រឡំនឹង "desert" (/ˈdez.ət/) ដែលជាវាលខ្សាច់។|តោះញ៉ាំបង្អែមរួមគ្នា។
+bill|/bɪl/|noun|a paper that shows how much you must pay|វិក្កយបត្រ|Can we have the *bill*, please?|A: Excuse me, could we get the bill?|B: Of course. I'll bring it now.|pay the bill; ask for the bill|check (US)|pay; price||Americans say "check" in a restaurant.|នៅភោជនីយដ្ឋាន ជនជាតិអាមេរិកនិយាយ "check"។|សុំគិតលុយបានទេ?
+tip|/tɪp/|noun|extra money you give a worker for good service|ប្រាក់ទឹកតែ|The service was great, so I left a *tip*.|A: Should we leave a tip?|B: Yes, a small one.|leave a tip; a good tip||waiter; service||||សេវាកម្មល្អណាស់ ដូច្នេះខ្ញុំទុកប្រាក់ទឹកតែ។
+takeaway|/ˈteɪk.ə.weɪ/|noun|food that you buy and eat somewhere else|អាហារខ្ចប់|I'm too tired to cook. Let's get a *takeaway*.|A: Is that for here or takeaway?|B: Takeaway, please.|get a takeaway; takeaway coffee|takeout (US)|deliver; restaurant|UK|Americans say "takeout", or "to go" when they order.|ជនជាតិអាមេរិកនិយាយ "takeout" ឬ "to go" ពេលកុម្ម៉ង់។|ខ្ញុំហត់ពេកមិនចង់ធ្វើម្ហូបទេ។ តោះទិញម្ហូបខ្ចប់។
+allergic|/əˈlɜː.dʒɪk/|adjective|becoming ill if you eat or touch a certain thing|មានប្រតិកម្មអាលែកស៊ី|I'm *allergic* to peanuts.|A: Does this have shrimp in it? I'm allergic.|B: Yes, it does. Try the chicken one.|allergic to seafood; allergic to nuts||ill; food||Say "allergic to", not "allergic with".|និយាយ "allergic to" មិនមែន "allergic with" ទេ។|ខ្ញុំមានប្រតិកម្មអាលែកស៊ីនឹងសណ្តែកដី។
+try|/traɪ/|verb|to eat or do something to see if you like it|សាកល្បង|You should *try* the fish amok here.|A: What's this?|B: It's a rice cake. Try it!|try some; try something new|taste|new; like||||អ្នកគួរតែសាកអាម៉ុកត្រីនៅទីនេះ។
+
+# at-the-shop | shopping | At the shop | នៅហាង | Ask about prices and sizes, and buy what you need. | សួរតម្លៃ និងទំហំ ហើយទិញអ្វីដែលអ្នកត្រូវការ។
+~ How much is this ...?
+~ Do you have this in ...?
+? You want to buy a shirt. What do you ask the seller?
+1 How much is this shirt? Do you have a big size?
+2 Excuse me, how much is this shirt? Do you have it in a larger size? Can I try it on?
+3 Hi, I like this shirt, but it's a bit tight. Do you have it in a large, and can I try it on?
+? Do you like shopping? Where do you usually shop?
+1 Yes, I do. I go to the market. It is cheap.
+2 I like it sometimes. I usually shop at the market because the prices are good.
+3 It depends. I enjoy looking around the market, but for clothes I mostly buy things online.
+How much is it?|/ˌhaʊ ˈmʌtʃ ɪz ɪt/|question|a question about the price|ថ្លៃប៉ុន្មាន?|I like this bag. *How much is it?*|A: How much is it?|B: It's five dollars.|how much is this; how much are these|What's the price?|price; cost||Use "How much are they?" for more than one thing.|បើមានច្រើនជាងមួយ ប្រើ "How much are they?"|ខ្ញុំចូលចិត្តកាបូបនេះ។ ថ្លៃប៉ុន្មាន?
+cheap|/tʃiːp/|adjective|costing little money|ថោក|Fruit is very *cheap* at this market.|A: Only two dollars? That's cheap!|B: I know. I bought three.|really cheap; cheap clothes|not expensive|price; expensive||"Cheap" can also mean poor quality. "A good price" is always positive.|"Cheap" ក៏អាចមានន័យថាគុណភាពអន់ដែរ។ "A good price" តែងតែមានន័យល្អ។|ផ្លែឈើនៅផ្សារនេះថោកណាស់។
+expensive|/ɪkˈspen.sɪv/|adjective|costing a lot of money|ថ្លៃ|That phone is too *expensive* for me.|A: Are you going to buy it?|B: No, it's too expensive.|too expensive; an expensive phone|costly|cheap; price||Say "The shirt is expensive", not "The price is expensive". A price is "high".|និយាយ "The shirt is expensive" មិនមែន "The price is expensive" ទេ។ តម្លៃត្រូវប្រើ "high"។|ទូរសព្ទនោះថ្លៃពេកសម្រាប់ខ្ញុំ។
+size|/saɪz/|noun|how big or small something is|ទំហំ លេខ (ខោអាវ ស្បែកជើង)|What *size* do you wear?|A: What size are you?|B: I'm a medium.|the right size; a bigger size||small; large||||តើអ្នកពាក់លេខប៉ុន្មាន?
+try on|/ˌtraɪ ˈɒn/|phrasal verb|to put on clothes to see if they fit|លមើល ពាក់សាក|Can I *try on* these shoes?|A: Can I try this on?|B: Sure. The fitting room is over there.|try on clothes; try it on||fit; mirror||Put "it" in the middle: "try it on", not "try on it".|ដាក់ "it" នៅកណ្តាល៖ "try it on" មិនមែន "try on it" ទេ។|ខ្ញុំសុំលស្បែកជើងនេះបានទេ?
+fit|/fɪt/|verb|to be the right size for someone|ត្រូវទំហំ ល្មម|These jeans don't *fit* me. They're too small.|A: How are the shoes?|B: They fit perfectly.|fit well; fit perfectly||size; tight||"Fit" is about size. "Suit" is about looking good on you.|"Fit" និយាយអំពីទំហំ។ "Suit" និយាយអំពីភាពសមស្អាត។|ខោខូវប៊យនេះមិនល្មមខ្ញុំទេ។ វាតូចពេក។
+pay|/peɪ/|verb|to give money for something|បង់ប្រាក់|Can I *pay* by card?|A: How would you like to pay?|B: In cash, please.|pay for; pay by card; pay in cash||money; bill||Say "pay for the shirt", not "pay the shirt".|និយាយ "pay for the shirt" មិនមែន "pay the shirt" ទេ។|ខ្ញុំអាចបង់តាមកាតបានទេ?
+cash|/kæʃ/|noun|money in notes and coins|សាច់ប្រាក់|Sorry, we only take *cash*.|A: Do you have any cash?|B: Only ten dollars.|pay in cash; have cash||card; coin||No plural: say "some cash", not "cashes".|គ្មានពហុវចនៈ៖ និយាយ "some cash" មិនមែន "cashes" ទេ។|សុំទោស យើងទទួលតែសាច់ប្រាក់។
+change|/tʃeɪndʒ/|noun|the money you get back when you pay too much|លុយអាប់|Here's your *change*. Have a nice day!|A: Do you have change for a twenty?|B: Let me see. Yes, I do.|give change; keep the change||cash; coin||No plural with this meaning: "small change", not "changes".|ក្នុងន័យនេះគ្មានពហុវចនៈ៖ "small change" មិនមែន "changes" ទេ។|នេះលុយអាប់របស់អ្នក។ សូមឱ្យមានថ្ងៃល្អ!
+receipt|/rɪˈsiːt/|noun|a paper that shows what you bought and paid|បង្កាន់ដៃ|Keep the *receipt* in case there's a problem.|A: Would you like a receipt?|B: Yes, please.|keep the receipt; ask for a receipt||pay; return||The "p" is silent.|អក្សរ "p" មិនបញ្ចេញសំឡេងទេ។|ទុកបង្កាន់ដៃ ក្រែងមានបញ្ហា។
+on sale|/ɒn ˈseɪl/|phrase|being sold at a lower price than normal|កំពុងបញ្ចុះតម្លៃ|These shoes are *on sale* this week.|A: That's a nice jacket!|B: Thanks! It was on sale.|be on sale; buy on sale|reduced|discount; price||"For sale" means you can buy it. "On sale" usually means it is cheaper than normal.|"For sale" គឺមានលក់។ "On sale" ជាធម្មតាគឺថោកជាងធម្មតា។|ស្បែកជើងនេះបញ្ចុះតម្លៃនៅសប្តាហ៍នេះ។
+discount|/ˈdɪs.kaʊnt/|noun|an amount taken off the price|ការបញ្ចុះតម្លៃ|Is there a *discount* for students?|A: If I buy two, can I get a discount?|B: OK, ten percent off.|get a discount; student discount|money off|sale; cheaper||||តើមានបញ្ចុះតម្លៃសម្រាប់សិស្សទេ?
+I'm just looking.|/aɪm ˌdʒʌst ˈlʊk.ɪŋ/|phrase|I do not need help; I am only looking at things|ខ្ញុំគ្រាន់តែមើលៗ|No, thanks. *I'm just looking*.|A: Can I help you?|B: I'm just looking, thanks.|just looking, thanks|I'm just browsing.|shop; help||This is polite when you add "thanks".|គួរសមពេលបន្ថែម "thanks"។|អត់ទេ អរគុណ។ ខ្ញុំគ្រាន់តែមើលៗ។
+I'll take it.|/aɪl ˈteɪk ɪt/|phrase|I have decided to buy it|ខ្ញុំយកមួយនេះ|It fits really well. *I'll take it*.|A: It's fifteen dollars.|B: Great, I'll take it.|I'll take this one; I'll take two||buy; decide||For more than one thing, say "I'll take them."|បើច្រើនជាងមួយ និយាយ "I'll take them."|វាល្មមល្អណាស់។ ខ្ញុំយកមួយនេះ។
+sold out|/ˌsəʊld ˈaʊt/|adjective|with none left to buy|លក់អស់ហើយ|Sorry, the small ones are *sold out*.|A: Do you still have tickets?|B: No, they're sold out.|completely sold out||finish; ticket||||សុំទោស លេខតូចលក់អស់ហើយ។
+
+# polite-little-words | greetings | Polite little words | ពាក្យគួរសមខ្លីៗ | Thank people, say sorry and wish them well. | អរគុណ សុំទោស និងជូនពរគេ។
+~ Thank you for ...
+~ Have a good ...!
+? Someone helps you carry your bags. What do you say?
+1 Thank you very much!
+2 Thank you so much for your help. That was very kind of you.
+3 Thanks so much, you're a lifesaver! Have a good day!
+? Your friend has a birthday today. What do you say?
+1 Happy birthday! This is for you.
+2 Happy birthday! I hope you have a great day. Here's a small gift.
+3 Happy birthday! Any big plans tonight? I got you a little something.
+please|/pliːz/|adverb|a word that makes a request polite|សូម|Can I have some water, *please*?|A: Would you like tea?|B: Yes, please.|yes, please; please sit down||polite; ask||"Yes, please" is the polite way to accept. Just "Yes" can sound cold.|"Yes, please" គឺជាវិធីគួរសមក្នុងការទទួលយក។ និយាយត្រឹម "Yes" អាចស្តាប់ទៅមិនសូវរាក់ទាក់។|សូមសុំទឹកបន្តិចបានទេ?
+thank you|/ˈθæŋk ju/|phrase|said when someone gives you something or helps you|អរគុណ|*Thank you* for your help.|A: Here's your coffee.|B: Thank you very much.|thank you very much; thank you for|thanks (informal)|grateful; polite||Use "for" and an "-ing" verb: "Thank you for coming."|ប្រើ "for" ជាមួយកិរិយាស័ព្ទ "-ing"៖ "Thank you for coming."|អរគុណសម្រាប់ជំនួយរបស់អ្នក។
+You're welcome.|/jɔː ˈwel.kəm/|phrase|the polite answer to "Thank you"|មិនអីទេ (ឆ្លើយតបនឹង អរគុណ)|*You're welcome.* Any time!|A: Thank you for the lift.|B: You're welcome.||No problem.; My pleasure.|thanks; reply||||មិនអីទេ។ ពេលណាក៏បាន!
+sorry|/ˈsɒr.i/|adjective|said when you do something wrong or feel bad for someone|សុំទោស|I'm *sorry* I'm late.|A: Ow! That's my foot.|B: Oh, sorry! Are you OK?|I'm so sorry; sorry about that||mistake; apologise||Say "Sorry I'm late", not "Sorry for late".|និយាយ "Sorry I'm late" មិនមែន "Sorry for late" ទេ។|សុំទោសដែលខ្ញុំមកយឺត។
+Good morning.|/ˌɡʊd ˈmɔː.nɪŋ/|phrase|hello, used before midday|អរុណសួស្តី|*Good morning*, everyone.|A: Good morning! Did you sleep well?|B: Morning! Yes, thanks.|good afternoon; good evening|Morning! (informal)|hello; day||||អរុណសួស្តី អ្នកទាំងអស់គ្នា។
+Good night.|/ˌɡʊd ˈnaɪt/|phrase|said when you leave at night or go to sleep|រាត្រីសួស្តី|I'm going to bed. *Good night*!|A: Good night, Mum.|B: Good night. Sleep well.|say good night||sleep; goodbye||It means goodbye. To say hello at night, use "Good evening."|ពាក្យនេះជាការលា។ បើចង់សួស្តីនៅពេលយប់ ត្រូវប្រើ "Good evening."|ខ្ញុំទៅគេងហើយ។ រាត្រីសួស្តី!
+Welcome!|/ˈwel.kəm/|phrase|said to someone who has just arrived|សូមស្វាគមន៍!|*Welcome* to our home!|A: Welcome! Please come in.|B: Thank you. What a nice house!|welcome to; welcome back||arrive; guest||"Welcome to Cambodia", not "Welcome you to Cambodia".|និយាយ "Welcome to Cambodia" មិនមែន "Welcome you to Cambodia" ទេ។|សូមស្វាគមន៍មកកាន់ផ្ទះយើង!
+Congratulations!|/kənˌɡrætʃ.əˈleɪ.ʃənz/|phrase|said when something good happens to someone|សូមអបអរសាទរ!|You passed? *Congratulations!*|A: We're getting married!|B: Congratulations! That's wonderful news.|congratulations on|Congrats! (informal)|success; happy||It always has an "s" at the end.|ពាក្យនេះតែងតែមាន "s" នៅខាងចុង។|អ្នកប្រឡងជាប់? សូមអបអរសាទរ!
+Happy birthday!|/ˌhæp.i ˈbɜːθ.deɪ/|phrase|said to someone on the day they were born|រីករាយថ្ងៃកំណើត!|*Happy birthday!* How old are you today?|A: It's my birthday today.|B: Oh, happy birthday!|happy birthday to you||gift; party||||រីករាយថ្ងៃកំណើត! ថ្ងៃនេះអ្នកអាយុប៉ុន្មានហើយ?
+Good luck!|/ˌɡʊd ˈlʌk/|phrase|said before someone does something difficult|សូមសំណាងល្អ!|*Good luck* with your exam!|A: I have a job interview tomorrow.|B: Good luck! You'll be great.|good luck with; good luck on||hope; exam||||សូមសំណាងល្អក្នុងការប្រឡង!
+Have a good day!|/ˌhæv ə ɡʊd ˈdeɪ/|phrase|a friendly thing to say when you leave|សូមឱ្យមានថ្ងៃល្អ!|Bye! *Have a good day!*|A: Here's your change. Have a good day!|B: Thanks. You too!|have a good weekend; have a good trip|Have a nice day!|goodbye; wish||Answer "You too!"|ឆ្លើយតបថា "You too!"|លាហើយ! សូមឱ្យមានថ្ងៃល្អ!
+No problem.|/ˌnəʊ ˈprɒb.ləm/|phrase|that is OK; I am happy to help|គ្មានបញ្ហាទេ|*No problem*. I can wait.|A: Sorry to call so early.|B: No problem. I was awake.|||okay; help|informal|||គ្មានបញ្ហាទេ។ ខ្ញុំអាចរង់ចាំ។
+Really?|/ˈrɪə.li/|question|said when you are surprised or interested|មែនហ្អី?|You speak four languages? *Really?*|A: I have six brothers.|B: Really? That's a big family!|oh, really; not really||surprise; interest||It keeps people talking. It does not mean you think they are lying.|ពាក្យនេះជួយឱ្យគេនិយាយបន្ត។ វាមិនមានន័យថាអ្នកគិតថាគេកុហកទេ។|អ្នកនិយាយបានបួនភាសា? មែនហ្អី?
+gift|/ɡɪft/|noun|something you give to someone|កាដូ អំណោយ|I bought a *gift* for my teacher.|A: This is for you.|B: A gift? You didn't have to!|a birthday gift; give a gift|present|birthday; give||||ខ្ញុំបានទិញកាដូឱ្យគ្រូខ្ញុំ។
+bless you|/ˈbles juː/|phrase|said when someone sneezes|សុំឱ្យសុខសប្បាយ (ពេលគេកណ្តាស់)|*Bless you!* Do you need a tissue?|A: Achoo!|B: Bless you!|||sneeze; polite||Answer "Thank you."|ឆ្លើយតបថា "Thank you."|សុំឱ្យសុខសប្បាយ! អ្នកត្រូវការក្រដាសជូតមាត់ទេ?
+
+# around-the-house | daily-life | Around the house | ការងារក្នុងផ្ទះ | Talk about chores and small jobs at home. | និយាយអំពីការងារផ្ទះ និងការងារតូចតាច។
+~ Can you ... the ...?
+~ It's your turn to ...
+? What jobs do you do at home?
+1 I clean my room and I water the plants.
+2 I clean the kitchen every day, and my brother takes out the rubbish. On Sundays we tidy up together.
+3 We share it. I do most of the cleaning, and my brother takes out the rubbish when he remembers!
+? Describe your home.
+1 My home is small. It is clean and quiet.
+2 I live in a small flat with my family. It's a bit messy, but it's quiet and comfortable.
+3 It's a small place on a quiet street. It gets messy during the week, so we tidy up on Sundays.
+turn on|/ˌtɜːn ˈɒn/|phrasal verb|to make a light or machine start|បើក (ភ្លើង ម៉ាស៊ីន)|Can you *turn on* the light?|A: It's so hot in here.|B: I'll turn on the fan.|turn on the TV; turn it on|switch on|light; fan||For lights and machines say "turn on", not "open the light".|សម្រាប់ភ្លើង និងម៉ាស៊ីន ត្រូវនិយាយ "turn on" មិនមែន "open the light" ទេ។|អ្នកជួយបើកភ្លើងបានទេ?
+turn off|/ˌtɜːn ˈɒf/|phrasal verb|to make a light or machine stop|បិទ (ភ្លើង ម៉ាស៊ីន)|Please *turn off* the TV before bed.|A: Did you turn off the lights?|B: Yes, all of them.|turn off the light; turn it off|switch off|electricity; stop||Not "close the light".|មិនមែន "close the light" ទេ។|សូមបិទទូរទស្សន៍មុនចូលគេង។
+clean|/kliːn/|verb|to take away dirt|សម្អាត|I *clean* the kitchen after dinner.|A: What are you doing today?|B: I have to clean my room.|clean the house; clean the floor||dirty; wash||||ខ្ញុំសម្អាតផ្ទះបាយក្រោយអាហារពេលល្ងាច។
+tidy up|/ˌtaɪ.di ˈʌp/|phrasal verb|to put things back in the right place|រៀបចំឱ្យមានរបៀប|Let's *tidy up* before Grandma comes.|A: Your toys are everywhere!|B: OK, I'll tidy up now.|tidy up your room; help tidy up|clean up|messy; neat||"Clean" removes dirt. "Tidy up" puts things in order.|"Clean" គឺជម្រះភាពកខ្វក់។ "Tidy up" គឺរៀបរបស់ឱ្យមានសណ្តាប់ធ្នាប់។|តោះរៀបចំផ្ទះមុនពេលជីដូនមកដល់។
+sweep the floor|/ˌswiːp ðə ˈflɔː/|phrase|to clean the floor with a broom|បោសផ្ទះ|I *sweep the floor* every morning.|A: There's sand everywhere.|B: I'll sweep the floor.|sweep the yard||broom; dust||The past is "swept".|អតីតកាលគឺ "swept"។|ខ្ញុំបោសផ្ទះរៀងរាល់ព្រឹក។
+take out the rubbish|/ˌteɪk aʊt ðə ˈrʌb.ɪʃ/|phrase|to carry the waste outside|យកសំរាមទៅចោល|It's your turn to *take out the rubbish*.|A: Can you take out the rubbish?|B: I did it this morning.|take the rubbish out|take out the trash (US)|bin; dirty|UK|||ដល់វេនអ្នកយកសំរាមទៅចោលហើយ។
+lock the door|/ˌlɒk ðə ˈdɔː/|phrase|to close a door with a key|ចាក់សោទ្វារ|Don't forget to *lock the door*.|A: Did you lock the door?|B: I think so. Let me check.|lock the gate; unlock the door||key; safe||||កុំភ្លេចចាក់សោទ្វារ។
+key|/kiː/|noun|a small metal thing that opens a lock|កូនសោ|I can't find my *keys*.|A: Where's the key?|B: It's on the table.|lose your keys; car key||lock; door||||ខ្ញុំរកកូនសោខ្ញុំមិនឃើញ។
+water the plants|/ˌwɔː.tə ðə ˈplɑːnts/|phrase|to give water to plants|ស្រោចទឹករុក្ខជាតិ|My mum *waters the plants* every evening.|A: The flowers look dry.|B: I'll water the plants.|water the garden||flower; garden||||ម្តាយខ្ញុំស្រោចទឹករុក្ខជាតិរៀងរាល់ល្ងាច។
+stay home|/ˌsteɪ ˈhəʊm/|phrase|to not go out|នៅផ្ទះ|I just want to *stay home* tonight.|A: Do you want to go to the market?|B: No, I'll stay home today.|stay home all day|stay in|go out; rest||||យប់នេះខ្ញុំគ្រាន់តែចង់នៅផ្ទះ។
+go out|/ˌɡəʊ ˈaʊt/|phrasal verb|to leave home to do something fun|ចេញក្រៅ (ដើរលេង)|We *go out* every Friday night.|A: Are you going out tonight?|B: Yes, for dinner with friends.|go out for dinner; go out with friends||stay home; fun||"Go out with someone" can also mean to be their boyfriend or girlfriend.|"Go out with someone" ក៏អាចមានន័យថាជាសង្សារគ្នាដែរ។|យើងចេញដើរលេងរៀងរាល់យប់ថ្ងៃសុក្រ។
+messy|/ˈmes.i/|adjective|not tidy, with things everywhere|រញ៉េរញ៉ៃ|Sorry, my room is really *messy*.|A: Can I come in?|B: Sure, but it's a bit messy.|a messy room; so messy|untidy|tidy; clean||||សុំទោស បន្ទប់ខ្ញុំរញ៉េរញ៉ៃណាស់។
+quiet|/ˈkwaɪ.ət/|adjective|with little or no noise|ស្ងាត់|Our street is very *quiet* at night.|A: Do you like living there?|B: Yes, it's nice and quiet.|a quiet place; be quiet||noisy; loud||"Quiet" has two sounds: "kwai-et". "Quite" (one sound) means "a little" or "very".|"Quiet" មានពីរព្យាង្គ "kwai-et"។ "Quite" មានតែមួយព្យាង្គ ហើយមានន័យថា "គួរសម"។|ផ្លូវរបស់យើងស្ងាត់ណាស់នៅពេលយប់។
+noisy|/ˈnɔɪ.zi/|adjective|with a lot of loud sounds|ឮខ្លាំង អ៊ូអរ|The neighbours are really *noisy*.|A: I can't sleep. It's too noisy.|B: Close the window.|a noisy street; so noisy|loud|quiet; sound||||អ្នកជិតខាងអ៊ូអរណាស់។
+fix|/fɪks/|verb|to make something work again|ជួសជុល|Can you *fix* my bike?|A: The fan isn't working.|B: My dad can fix it.|fix the fan; get it fixed|repair|broken; tool||||អ្នកជួសជុលកង់ខ្ញុំបានទេ?
+
+# describing-people | family | Describing people | ការពិពណ៌នាមនុស្ស | Say what people look like and what they are like. | ប្រាប់អំពីរូបរាង និងចរិតរបស់មនុស្ស។
+~ She's ... and she has ...
+~ What does he look like?
+? Describe your best friend.
+1 My best friend is Nita. She is tall and funny.
+2 My best friend is Nita. She's tall, with long hair, and she's really funny. We've been friends since school.
+3 That'd be Nita. She's tall, always smiling, and the funniest person I know. People think we're twins!
+? What was your favourite teacher like?
+1 He was kind. He was old and he had glasses.
+2 He was kind but strict. He wore glasses and he always told funny stories.
+3 He was pretty strict, but in a good way. He wore these huge glasses, and he made everybody laugh.
+tall|/tɔːl/|adjective|with a body that goes up high|ខ្ពស់|My brother is very *tall*.|A: How tall are you?|B: I'm one metre seventy.|very tall; how tall||short; high||Use "tall" for people and buildings, not "high".|ប្រើ "tall" សម្រាប់មនុស្ស និងអគារ មិនមែន "high" ទេ។|បងប្រុសខ្ញុំខ្ពស់ណាស់។
+short|/ʃɔːt/|adjective|not tall, or not long|ទាប ខ្លី|She has *short* hair.|A: Is he tall?|B: No, he's quite short.|short hair; a short man||tall; long||||នាងមានសក់ខ្លី។
+young|/jʌŋ/|adjective|not old|ក្មេង|She's too *young* to drive.|A: How old is your teacher?|B: She's young, about twenty-five.|young people; very young||old; child||||នាងនៅក្មេងពេកមិនអាចបើកបរបានទេ។
+kind|/kaɪnd/|adjective|good to other people and ready to help|ចិត្តល្អ|Your mother is so *kind*.|A: I can take you home.|B: That's very kind of you.|very kind; kind to|nice|friendly; help||||ម្តាយរបស់អ្នកចិត្តល្អណាស់។
+funny|/ˈfʌn.i/|adjective|making you laugh|កំប្លែង|My uncle is really *funny*.|A: Why are you laughing?|B: This video is so funny!|a funny story; so funny||laugh; joke||"The party was fun" means enjoyable. "The party was funny" means strange or making you laugh.|"The party was fun" មានន័យថាសប្បាយ។ "The party was funny" មានន័យថាចម្លែក ឬធ្វើឱ្យសើច។|ពូខ្ញុំកំប្លែងណាស់។
+strict|/strɪkt/|adjective|wanting people to follow the rules|តឹងរ៉ឹង|My parents are quite *strict*.|A: Can you stay out late?|B: No, my dad is very strict.|strict parents; a strict teacher||rule; serious||||ឪពុកម្តាយខ្ញុំតឹងរ៉ឹងគួរសម។
+look like|/ˈlʊk laɪk/|phrasal verb|to have a face or body similar to someone|មើលទៅដូច|You *look like* your sister.|A: What does he look like?|B: He's tall, with black hair.|look like your mother; what does she look like||similar; face||"What does she look like?" asks about her body. "What is she like?" asks about her character.|"What does she look like?" សួរអំពីរូបរាង។ "What is she like?" សួរអំពីចរិត។|អ្នកមើលទៅដូចបងស្រីអ្នក។
+wear|/weə/|verb|to have clothes or glasses on your body|ស្លៀក ពាក់|He *wears* glasses.|A: What should I wear tonight?|B: Something nice. It's a wedding.|wear glasses; wear a dress||clothes; put on||"Put on" is the action. "Wear" is having it on.|"Put on" គឺសកម្មភាពពាក់។ "Wear" គឺកំពុងពាក់។|គាត់ពាក់វ៉ែនតា។
+long hair|/ˌlɒŋ ˈheə/|noun|hair that is not short|សក់វែង|My sister has *long hair*.|A: Which one is Bopha?|B: The girl with long hair.|curly hair; straight hair||short; cut||No "a" and no "s": "She has long hair", not "a long hair" or "hairs".|គ្មាន "a" និងគ្មាន "s"៖ "She has long hair" មិនមែន "a long hair" ឬ "hairs" ទេ។|បងស្រីខ្ញុំមានសក់វែង។
+handsome|/ˈhæn.səm/|adjective|good-looking, usually for a man|សង្ហា|Your grandfather was very *handsome*.|A: Who's that handsome man?|B: That's my cousin!|a handsome man; so handsome|good-looking|beautiful; attractive||||ជីតារបស់អ្នកសង្ហាណាស់កាលពីមុន។
+beautiful|/ˈbjuː.tɪ.fəl/|adjective|very nice to look at|ស្អាត|What a *beautiful* baby!|A: This is my hometown.|B: It's beautiful!|a beautiful smile; really beautiful|lovely|pretty; handsome||||ទារកនេះស្អាតម្ល៉េះ!
+best friend|/ˌbest ˈfrend/|noun|the friend you like most|មិត្តជិតស្និទ្ធបំផុត|She's my *best friend*.|A: How do you know Dara?|B: He's my best friend from school.|my best friend; best friends since||close; trust||||នាងជាមិត្តជិតស្និទ្ធបំផុតរបស់ខ្ញុំ។
+twins|/twɪnz/|noun|two children born at the same time to the same mother|កូនភ្លោះ|My cousins are *twins*.|A: They look the same!|B: Yes, they're twins.|identical twins; have twins||brother; sister||||បងប្អូនជីដូនមួយរបស់ខ្ញុំជាកូនភ្លោះ។
+smile|/smaɪl/|verb|to make a happy face|ញញឹម|He always *smiles* at everyone.|A: Everybody ready? Smile!|B: Wait, my eyes were closed!|smile at someone; a big smile||happy; laugh||Say "smile at me", not "smile to me".|និយាយ "smile at me" មិនមែន "smile to me" ទេ។|គាត់តែងតែញញឹមដាក់គ្រប់គ្នា។
+personality|/ˌpɜː.sənˈæl.ə.ti/|noun|what a person is like inside|ចរិត បុគ្គលិកលក្ខណៈ|She has a great *personality*.|A: What do you like about him?|B: His personality. He's so positive.|a great personality; a strong personality|character|kind; shy||||នាងមានចរិតល្អណាស់។
+
+# in-the-kitchen | food | In the kitchen | នៅក្នុងផ្ទះបាយ | Talk about cooking and how food tastes. | និយាយអំពីការចម្អិន និងរសជាតិអាហារ។
+~ First, ... Then ...
+~ It tastes ...
+? How do you cook your favourite dish?
+1 I fry the meat. I put vegetables and salt.
+2 First, I chop the vegetables. Then I fry the meat, add the vegetables and cook it for five minutes.
+3 It's really easy. You chop everything up, fry the meat first, throw in the vegetables and taste it as you go.
+? Do you cook at home?
+1 Yes. I cook rice and soup.
+2 Yes, I cook most evenings. I usually make soup and fry some fish.
+3 Most evenings, yeah. I make a big pot of soup and eat the leftovers for lunch the next day.
+cook|/kʊk/|verb|to make food ready to eat with heat|ចម្អិន ធ្វើម្ហូប|My dad *cooks* really well.|A: Can you cook?|B: A little. I can make eggs.|cook rice; cook dinner||kitchen; chef||A "cook" is a person. A "cooker" is a machine.|"Cook" ជាមនុស្ស។ "Cooker" ជាចង្ក្រាន។|ឪពុកខ្ញុំធ្វើម្ហូបឆ្ងាញ់ណាស់។
+chop|/tʃɒp/|verb|to cut food into pieces with a knife|ចិញ្ច្រាំ កាត់ជាដុំៗ|*Chop* the onions into small pieces.|A: How can I help?|B: Can you chop these carrots?|chop vegetables; chop it up|cut up|knife; piece||||ចិញ្ច្រាំខ្ទឹមបារាំងជាដុំតូចៗ។
+boil|/bɔɪl/|verb|to cook in very hot water|ស្ងោរ|*Boil* the eggs for eight minutes.|A: Is the water ready?|B: Not yet. It isn't boiling.|boil water; boiled eggs||hot; pot||||ស្ងោរស៊ុតប្រាំបីនាទី។
+fry|/fraɪ/|verb|to cook in hot oil|ចៀន ឆា|I'll *fry* some fish for lunch.|A: How do you cook it?|B: Just fry it with garlic.|fry an egg; fried rice||oil; pan||||ខ្ញុំនឹងចៀនត្រីសម្រាប់អាហារថ្ងៃត្រង់។
+grill|/ɡrɪl/|verb|to cook over or under strong heat|អាំង|We're going to *grill* some chicken tonight.|A: Smells good! What is it?|B: We're grilling beef.|grilled fish; grill meat|barbecue|fire; smoke||||យប់នេះយើងនឹងអាំងសាច់មាន់។
+fresh|/freʃ/|adjective|just made or picked; not old|ស្រស់|The fish here is really *fresh*.|A: Is this bread fresh?|B: Yes, I made it this morning.|fresh fruit; fresh fish||market; old||||ត្រីនៅទីនេះស្រស់ណាស់។
+sweet|/swiːt/|adjective|tasting like sugar|ផ្អែម|This coffee is too *sweet* for me.|A: How's the mango?|B: So sweet!|too sweet; something sweet||sugar; dessert||||កាហ្វេនេះផ្អែមពេកសម្រាប់ខ្ញុំ។
+salty|/ˈsɔːl.ti/|adjective|tasting of salt|ប្រៃ|The soup is a bit *salty*.|A: Is it OK?|B: It's good, but a little salty.|too salty; salty snacks||salt; taste||||ស៊ុបនេះប្រៃបន្តិច។
+bitter|/ˈbɪt.ə/|adjective|with a strong taste, like black coffee|ល្វីង|I don't like *bitter* coffee.|A: Do you want sugar?|B: Yes, please. It's too bitter.|taste bitter; bitter melon||coffee; sweet||||ខ្ញុំមិនចូលចិត្តកាហ្វេល្វីងទេ។
+taste|/teɪst/|verb|to have a flavour, or to try a little food|មានរសជាតិ ភ្លក់|This *tastes* amazing!|A: Can you taste this for me?|B: Mmm. It needs salt.|taste good; taste like||flavour; try||Say "It tastes good", not "It tastes well".|និយាយ "It tastes good" មិនមែន "It tastes well" ទេ។|នេះឆ្ងាញ់អស្ចារ្យ!
+vegetables|/ˈvedʒ.tə.bəlz/|noun|plants you eat, such as carrots and cabbage|បន្លែ|Eat your *vegetables*!|A: What's in the soup?|B: Chicken and vegetables.|fresh vegetables; green vegetables|veg (UK); veggies (US)|fruit; healthy||Say three parts: "VEJ-tuh-bulz". The middle "e" is silent.|អានជាបីព្យាង្គ៖ "VEJ-tuh-bulz"។ អក្សរ "e" កណ្តាលមិនបញ្ចេញសំឡេងទេ។|ញ៉ាំបន្លែរបស់អ្នកទៅ!
+meat|/miːt/|noun|food from animals|សាច់|I don't eat much *meat*.|A: Do you eat meat?|B: No, I'm a vegetarian.|red meat; eat meat||chicken; beef||English speakers often do not count fish as meat.|ជនជាតិអង់គ្លេសច្រើនមិនរាប់ត្រីជា "meat" ទេ។|ខ្ញុំមិនសូវញ៉ាំសាច់ទេ។
+leftovers|/ˈleftˌəʊ.vəz/|noun|food that you did not finish at a meal|អាហារសល់|We had *leftovers* for lunch.|A: What's for dinner?|B: Leftovers from yesterday.|eat leftovers; heat up leftovers||fridge; waste||||យើងញ៉ាំអាហារសល់សម្រាប់ពេលថ្ងៃត្រង់។
+heat up|/ˌhiːt ˈʌp/|phrasal verb|to make food hot again|កម្ដៅ|I'll *heat up* some soup.|A: It's cold now.|B: I can heat it up for you.|heat it up; heat up food|warm up|microwave; hot||||ខ្ញុំនឹងកម្ដៅស៊ុបខ្លះ។
+set the table|/ˌset ðə ˈteɪ.bəl/|phrase|to put plates and spoons on the table before a meal|រៀបតុបាយ|Can you *set the table*, please?|A: Dinner is almost ready.|B: OK, I'll set the table.|help set the table|lay the table (UK)|plate; spoon||||អ្នកជួយរៀបតុបាយបានទេ?
+
+# money-every-day | shopping | Everyday money | លុយកាក់ប្រចាំថ្ងៃ | Save, spend, bargain and return things. | សន្សំ ចំណាយ តថ្លៃ និងយកទំនិញទៅសងវិញ។
+~ It costs ...
+~ Can I return this? It's ...
+? Are you good at saving money?
+1 No. I spend a lot of money on food.
+2 Not really. I try to save a little every month, but I spend too much on coffee.
+3 I'm getting better. I put a bit away every month, but I still spend far too much on coffee.
+? You bought a fan, but it doesn't work. What do you say at the shop?
+1 Hello. This fan is broken. Can I have my money back?
+2 Hi, I bought this fan yesterday, but it's broken. Can I return it? I have the receipt.
+3 Hi, I got this fan here yesterday, but it won't turn on. Could I get a refund, or swap it for another one?
+cost|/kɒst/|verb|to have a price|មានតម្លៃ|How much does it *cost*?|A: Nice bag! How much did it cost?|B: Only eight dollars.|cost a lot; how much does it cost||price; pay||Say "How much does it cost?", not "How much it cost?" The past is also "cost".|និយាយ "How much does it cost?" មិនមែន "How much it cost?" ទេ។ អតីតកាលក៏ "cost" ដែរ។|វាមានតម្លៃប៉ុន្មាន?
+price|/praɪs/|noun|the money you pay for something|តម្លៃ|The *price* is on the box.|A: Is that a good price?|B: Yes, it's cheaper than online.|a good price; a high price; the best price||cost; cheap||A price is "high" or "low", not "expensive" or "cheap".|តម្លៃត្រូវប្រើ "high" ឬ "low" មិនមែន "expensive" ឬ "cheap" ទេ។|តម្លៃមាននៅលើប្រអប់។
+spend|/spend/|verb|to use money to buy things|ចំណាយ|I *spend* too much on clothes.|A: How much did you spend?|B: About thirty dollars.|spend money on; spend too much||money; waste||Say "spend money on food", not "spend money for food". The past is "spent".|និយាយ "spend money on food" មិនមែន "for food" ទេ។ អតីតកាលគឺ "spent"។|ខ្ញុំចំណាយលើខោអាវច្រើនពេក។
+save money|/ˌseɪv ˈmʌn.i/|phrase|to keep money to use later|សន្សំលុយ|I'm trying to *save money* for a motorbike.|A: Do you want to eat out?|B: Not this week. I'm saving money.|save money for; save some money||bank; spend||||ខ្ញុំកំពុងព្យាយាមសន្សំលុយទិញម៉ូតូ។
+wallet|/ˈwɒl.ɪt/|noun|a small case for money and cards|កាបូបលុយ|I left my *wallet* at home.|A: What's wrong?|B: I can't find my wallet!|lose your wallet; a leather wallet|purse (for women, UK)|cash; card||||ខ្ញុំភ្លេចកាបូបលុយនៅផ្ទះ។
+owe|/əʊ/|verb|to have to pay someone back|ជំពាក់|I *owe* you five dollars.|A: How much do I owe you?|B: Nothing. It's my treat.|owe someone money; how much do I owe you||borrow; debt||||ខ្ញុំជំពាក់អ្នកប្រាំដុល្លារ។
+bargain|/ˈbɑː.ɡɪn/|verb|to talk about a price to make it lower|តថ្លៃ|You can *bargain* at the market.|A: He said ten dollars.|B: Try to bargain. Offer him seven.|bargain with the seller; bargain over||discount; market||As a noun, "a bargain" is something at a very good price.|ជានាម "a bargain" គឺរបស់ដែលមានតម្លៃថោកសមរម្យណាស់។|អ្នកអាចតថ្លៃនៅផ្សារបាន។
+customer|/ˈkʌs.tə.mə/|noun|a person who buys something|អតិថិជន|The shop is full of *customers*.|A: Is the café busy?|B: Yes, we have a lot of customers today.|a regular customer; customer service||shop; buy||||ហាងពេញដោយអតិថិជន។
+queue|/kjuː/|noun|a line of people who are waiting|ជួររង់ចាំ|There's a long *queue* at the bank.|A: Are you in the queue?|B: Yes, but you can go first.|join the queue; a long queue|line (US)|wait; people|UK|It sounds just like the letter "Q".|អានដូចអក្សរ "Q" បេះបិទ។|មានជួរវែងនៅធនាគារ។
+open|/ˈəʊ.pən/|adjective|ready for customers|បើក|Is the bank *open* on Saturday?|A: Are you still open?|B: Yes, until nine.|open until; still open||closed; hours||Say "The shop is open", not "The shop is opened".|និយាយ "The shop is open" មិនមែន "The shop is opened" ទេ។|តើធនាគារបើកនៅថ្ងៃសៅរ៍ទេ?
+closed|/kləʊzd/|adjective|not ready for customers|បិទ|Sorry, we're *closed*.|A: Let's go to the museum.|B: It's closed on Mondays.|closed on Sundays; closed for lunch||open; shut||||សុំទោស យើងបិទហើយ។
+return|/rɪˈtɜːn/|verb|to take something back to the shop|យកទៅសងវិញ (ទំនិញ)|I'd like to *return* these shoes.|A: The shirt is too small.|B: You can return it within seven days.|return something to the shop|take back|receipt; refund||Do not add "back": "return it", not "return it back".|កុំបន្ថែម "back"៖ "return it" មិនមែន "return it back" ទេ។|ខ្ញុំចង់យកស្បែកជើងនេះមកសងវិញ។
+refund|/ˈriː.fʌnd/|noun|money you get back when you return something|ការសងប្រាក់វិញ|Can I get a *refund*?|A: This doesn't work.|B: I'm sorry. Would you like a refund?|get a refund; a full refund|money back|return; receipt||||ខ្ញុំអាចសុំប្រាក់វិញបានទេ?
+broken|/ˈbrəʊ.kən/|adjective|damaged or not working|ខូច បាក់ បែក|My phone screen is *broken*.|A: Can I use the lift?|B: No, it's broken.|a broken window; completely broken|not working|fix; damage||||អេក្រង់ទូរសព្ទខ្ញុំបែក។
+second-hand|/ˌsek.əndˈhænd/|adjective|not new; owned by someone before|មួយទឹក|I bought a *second-hand* motorbike.|A: Is your laptop new?|B: No, it's second-hand, but it works well.|second-hand clothes; buy second-hand|used|cheap; new||||ខ្ញុំបានទិញម៉ូតូមួយទឹក។

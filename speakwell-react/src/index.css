@@ -1,0 +1,64 @@
+@import "tailwindcss";
+@font-face { font-family: "Kantumruy Pro"; font-weight: 400; font-display: swap; src: url("@fontsource/kantumruy-pro/files/kantumruy-pro-khmer-400-normal.woff2") format("woff2"); unicode-range: U+1780-17FF, U+19E0-19FF, U+200B-200D, U+25CC; }
+@font-face { font-family: "Kantumruy Pro"; font-weight: 600 700; font-display: swap; src: url("@fontsource/kantumruy-pro/files/kantumruy-pro-khmer-600-normal.woff2") format("woff2"); unicode-range: U+1780-17FF, U+19E0-19FF, U+200B-200D, U+25CC; }
+@font-face { font-family: "Andika"; font-display: swap; src: url("@fontsource/andika/files/andika-latin-400-normal.woff2") format("woff2"); unicode-range: U+0000-00FF; }
+@font-face { font-family: "Andika"; font-display: swap; src: url("@fontsource/andika/files/andika-latin-ext-400-normal.woff2") format("woff2"); unicode-range: U+0100-02FF; }
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg: #ffffff; --surface: #ffffff; --soft: #faf2f6; --line: #e8d9e1;
+  --ink: #2a1521; --muted: #70596a;
+  --brand: #861b4d; --brand-ink: #ffffff; --field: #6d1440; --field-ink: #fff5fa; --field-soft: #8c2a5a;
+  --lotus: #f8dde8; --lotus-ink: #5c1035;
+  --saffron: #ffc23d; --saffron-ink: #382300; --saffron-soft: #fff0cb;
+  --good: #0c6b5d; --good-soft: #daf2ec; --bad: #b3340c; --bad-soft: #fde6dc;
+}
+.dark {
+  --bg: #1b0f17; --surface: #281822; --soft: #312029; --line: #4a3340;
+  --ink: #fbeff5; --muted: #c5a9b8;
+  --brand: #f48dba; --brand-ink: #33071d; --field: #4e0f2e; --field-ink: #fff0f7; --field-soft: #6d1f46;
+  --lotus: #57203b; --lotus-ink: #ffdcea;
+  --saffron: #ffc23d; --saffron-ink: #382300; --saffron-soft: #493513;
+  --good: #6fd6c2; --good-soft: #143d36; --bad: #ff9d7a; --bad-soft: #4d2215;
+}
+@theme inline {
+  --font-sans: "Figtree Variable", "Kantumruy Pro", system-ui, sans-serif;
+  --font-khmer: "Kantumruy Pro", "Khmer OS", "Noto Sans Khmer", sans-serif;
+  --font-ipa: "Andika", "Noto Sans", "Segoe UI", sans-serif;
+  --color-bg: var(--bg); --color-surface: var(--surface); --color-soft: var(--soft); --color-line: var(--line);
+  --color-ink: var(--ink); --color-muted: var(--muted);
+  --color-brand: var(--brand); --color-brand-ink: var(--brand-ink);
+  --color-field: var(--field); --color-field-ink: var(--field-ink); --color-field-soft: var(--field-soft);
+  --color-lotus: var(--lotus); --color-lotus-ink: var(--lotus-ink);
+  --color-saffron: var(--saffron); --color-saffron-ink: var(--saffron-ink); --color-saffron-soft: var(--saffron-soft);
+  --color-good: var(--good); --color-good-soft: var(--good-soft); --color-bad: var(--bad); --color-bad-soft: var(--bad-soft);
+}
+@layer base {
+  * { border-color: var(--line); }
+  html { color-scheme: light; }
+  html.dark { color-scheme: dark; }
+  body { background: var(--bg); color: var(--ink); font-family: var(--font-sans); font-size: 16px; line-height: 1.55; overflow-x: clip; }
+  h1, h2, h3 { text-wrap: balance; }
+  button:not(:disabled), [role="button"] { cursor: pointer; }
+  :focus-visible { outline: 3px solid var(--saffron); outline-offset: 2px; box-shadow: 0 0 0 2px var(--ink); }
+  [lang="km"] { font-family: var(--font-khmer); line-height: 1.8; }
+  @media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation: none !important; transition: none !important; } }
+}
+/* Speech bubbles: the one signature shape in the product. */
+@utility bubble-a { border-radius: 20px 20px 20px 4px; }
+@utility bubble-b { border-radius: 20px 20px 4px 20px; }
+/* A faint krama check, the woven scarf pattern. */
+@utility krama {
+  background-image:
+    repeating-linear-gradient(0deg, rgb(255 255 255 / 0.055) 0 14px, transparent 14px 28px),
+    repeating-linear-gradient(90deg, rgb(255 255 255 / 0.055) 0 14px, transparent 14px 28px);
+}
+@utility flip-scene { perspective: 1400px; }
+@utility flip-inner { transform-style: preserve-3d; transition: transform 0.5s cubic-bezier(0.3, 0.8, 0.3, 1); }
+@utility flip-face { backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+@keyframes pulse-ring { from { box-shadow: 0 0 0 0 color-mix(in srgb, var(--bad) 55%, transparent); } to { box-shadow: 0 0 0 18px transparent; } }
+@utility recording { animation: pulse-ring 1.2s ease-out infinite; }
+/* Khmer stacks vowels and subscripts above and below the line, so it needs more height. */
+html[lang="km"] :is(h1, h2, h3) { line-height: 1.5; letter-spacing: 0; }
+html[lang="km"] h1 { font-size: 2.1rem; }
+html[lang="km"] body { line-height: 1.75; }
