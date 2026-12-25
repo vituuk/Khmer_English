@@ -376,7 +376,6 @@ export function WelcomeVideoModal() {
   const [finished, setFinished] = useState(false);
   const [guideLang, setGuideLang] = useState<Language>(() => savedGuideLang ?? settings.language);
   const [voiceOn, setVoiceOn] = useState(() => savedVoiceOn);
-  const [voiceLang, setVoiceLang] = useState<Language>(() => savedGuideLang ?? settings.language);
   const [autoplayBlocked, setAutoplayBlocked] = useState(false);
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const loadedTrack = useRef<string>("");
@@ -405,7 +404,6 @@ export function WelcomeVideoModal() {
       setPlaying(true);
       setGuideLang(initialLang);
       setVoiceOn(savedVoiceOn);
-      setVoiceLang(initialLang);
       setAutoplayBlocked(false);
     } else {
       stopAudio();
@@ -422,7 +420,7 @@ export function WelcomeVideoModal() {
       audioRef.current?.pause();
       return;
     }
-    const trackKey = `${voiceLang}-${index}`;
+    const trackKey = `${guideLang}-${index}`;
     let audio = audioRef.current;
     if (!audio) {
       audio = new Audio();
@@ -431,7 +429,7 @@ export function WelcomeVideoModal() {
     const isNewTrack = loadedTrack.current !== trackKey;
     if (isNewTrack) {
       loadedTrack.current = trackKey;
-      audio.src = audioSrc(voiceLang, index);
+      audio.src = audioSrc(guideLang, index);
       audio.currentTime = 0;
     }
     audio.playbackRate = Math.max(0.85, Math.min(1.25, settings.rate));
@@ -462,7 +460,7 @@ export function WelcomeVideoModal() {
         setAutoplayBlocked(true);
       });
     }
-  }, [open, voiceOn, playing, finished, index, voiceLang, settings.rate]);
+  }, [open, voiceOn, playing, finished, index, guideLang, settings.rate]);
 
   // Fallback timer clock when muted or waiting for autoplay unlock.
   useEffect(() => {
@@ -537,24 +535,12 @@ export function WelcomeVideoModal() {
     savedVoiceOn = true;
     savedScene = index;
     setGuideLang(lang);
-    setVoiceLang(lang);
     setVoiceOn(true);
     setAutoplayBlocked(false);
     setFinished(false);
     setPlaying(true);
     setLocal(0);
   }, [index, stopAudio]);
-
-  const selectVoiceLanguage = useCallback((lang: Language) => {
-    stopAudio();
-    savedVoiceOn = true;
-    setVoiceLang(lang);
-    setVoiceOn(true);
-    setAutoplayBlocked(false);
-    setFinished(false);
-    setPlaying(true);
-    setLocal(0);
-  }, [stopAudio]);
 
   const toggleVoice = useCallback(() => {
     setVoiceOn((v) => {
@@ -699,27 +685,10 @@ export function WelcomeVideoModal() {
               <ChevronRight className="size-4" aria-hidden />
             </Button>
           </div>
-          <div className="flex flex-wrap items-center gap-1.5">
-            <div role="group" aria-label={t("Voice language")} className="flex rounded-xl bg-soft p-1">
-              {(["km", "en"] as const).map((l) => (
-                <button
-                  key={l}
-                  type="button"
-                  lang={l}
-                  aria-pressed={voiceOn && voiceLang === l}
-                  onClick={() => selectVoiceLanguage(l)}
-                  className="flex min-h-8 items-center gap-1 rounded-lg px-2.5 text-xs font-semibold text-muted transition-colors aria-pressed:bg-saffron aria-pressed:text-saffron-ink"
-                >
-                  <Volume2 className="size-3.5" aria-hidden />
-                  {l === "km" ? t("Khmer voice") : t("English voice")}
-                </button>
-              ))}
-            </div>
-            <Button type="button" size="sm" variant={voiceOn ? "outline" : "soft"} onClick={toggleVoice}>
-              {voiceOn ? <VolumeX className="size-4" aria-hidden /> : <Volume2 className="size-4" aria-hidden />}
-              {voiceOn ? t("Mute") : t("Turn on voice")}
-            </Button>
-          </div>
+          <Button type="button" size="sm" variant={voiceOn ? "accent" : "outline"} aria-pressed={voiceOn} onClick={toggleVoice}>
+            {voiceOn ? <Volume2 className="size-4" aria-hidden /> : <VolumeX className="size-4" aria-hidden />}
+            {voiceOn ? t("Sound on") : t("Muted")}
+          </Button>
         </div>
 
         {/* Clickable Chapter Pills */}
