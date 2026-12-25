@@ -89,7 +89,21 @@ function formatTime(sec: number) {
 }
 
 /* ---------- Animated visual stage for each chapter ---------- */
-function SceneVisual({ scene, progress, playing, t }: { scene: SceneDef["id"]; progress: number; playing: boolean; t: (en: string, vars?: Record<string, string | number>) => string }) {
+function SceneVisual({
+  scene,
+  progress,
+  playing,
+  guideLang,
+  onSelectLang,
+  t,
+}: {
+  scene: SceneDef["id"];
+  progress: number;
+  playing: boolean;
+  guideLang: Language;
+  onSelectLang: (lang: Language) => void;
+  t: (en: string, vars?: Record<string, string | number>) => string;
+}) {
   if (scene === "welcome") {
     return (
       <div key="welcome" className="video-scene-in flex h-full flex-col items-center justify-center px-3 text-center sm:px-4">
@@ -120,10 +134,31 @@ function SceneVisual({ scene, progress, playing, t }: { scene: SceneDef["id"]; p
             </div>
           ))}
         </div>
-        <div className="mt-3 inline-flex items-center gap-2 rounded-full bg-black/30 px-3.5 py-1.5 text-xs font-semibold text-white/90 sm:mt-4 sm:px-4 sm:text-sm">
-          <span className={cn("rounded-full px-2.5 py-0.5 transition-colors", progress < 0.5 ? "bg-white text-[#6d1440]" : "text-white/80")}>English</span>
-          <span aria-hidden>↔</span>
-          <span lang="km" className={cn("rounded-full px-2.5 py-0.5 transition-colors", progress >= 0.5 ? "bg-white text-[#6d1440]" : "text-white/80")}>ភាសាខ្មែរ</span>
+        <div
+          role="group"
+          aria-label={t("Watch guide language")}
+          onClick={(e) => e.stopPropagation()}
+          className="mt-3 inline-flex items-center gap-1.5 rounded-full bg-black/35 p-1 text-xs font-semibold text-white/90 sm:mt-4 sm:text-sm"
+        >
+          <button
+            type="button"
+            lang="en"
+            aria-pressed={guideLang === "en"}
+            onClick={(e) => { e.stopPropagation(); onSelectLang("en"); }}
+            className={cn("rounded-full px-3 py-1 transition-colors", guideLang === "en" ? "bg-white text-[#6d1440] shadow-sm" : "text-white/85 hover:bg-white/15")}
+          >
+            English
+          </button>
+          <span aria-hidden className="px-0.5 text-white/70">↔</span>
+          <button
+            type="button"
+            lang="km"
+            aria-pressed={guideLang === "km"}
+            onClick={(e) => { e.stopPropagation(); onSelectLang("km"); }}
+            className={cn("rounded-full px-3 py-1 transition-colors", guideLang === "km" ? "bg-white text-[#6d1440] shadow-sm" : "text-white/85 hover:bg-white/15")}
+          >
+            ភាសាខ្មែរ
+          </button>
         </div>
       </div>
     );
@@ -573,7 +608,7 @@ export function GuidePage() {
 
           {/* Center animated scene */}
           <div className="flex flex-1 flex-col justify-center py-4 sm:min-h-0 sm:py-2">
-            <SceneVisual scene={currentScene.id} progress={local} playing={playing} t={t} />
+            <SceneVisual scene={currentScene.id} progress={local} playing={playing} guideLang={guideLang} onSelectLang={selectGuideLanguage} t={t} />
           </div>
 
           {/* Subtitle / Caption bar */}
