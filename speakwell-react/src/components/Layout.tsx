@@ -1,8 +1,9 @@
-import { BookOpen, CalendarCheck, ChartNoAxesColumn, Dumbbell, Home, Menu, RotateCcw, Settings, type LucideIcon } from "lucide-react";
+import { BookOpen, CalendarCheck, ChartNoAxesColumn, CirclePlay, Dumbbell, Home, Menu, RotateCcw, Settings, type LucideIcon } from "lucide-react";
 import { useEffect, useState } from "react";
 import { NavLink, Outlet, useLocation } from "react-router-dom";
 import { isDue } from "@/shared";
 import { Dialog, DialogContent, DialogTrigger } from "@/components/ui/dialog";
+import { openWelcomeVideo, WelcomeVideoModal } from "@/components/WelcomeVideo";
 import { ACTIVITIES } from "@/pages/Practise";
 import { stopSpeaking } from "@/lib/speech";
 import { useActions, useLearner } from "@/lib/store";
@@ -64,7 +65,14 @@ export function Layout() {
   return (
     <div className="lg:grid lg:grid-cols-[15.5rem_minmax(0,1fr)]">
       <a href="#main" className="sr-only z-50 rounded-xl bg-saffron px-4 py-3 font-semibold text-saffron-ink focus:not-sr-only focus:fixed focus:left-4 focus:top-4" onClick={(e) => { e.preventDefault(); document.getElementById("main")?.focus(); }}>{t("Skip to content")}</a>
-      <aside className="krama sticky top-0 hidden h-dvh overflow-y-auto bg-field px-4 py-6 text-field-ink lg:block"><Logo className="mb-8 px-3" /><NavList onField /><LanguageSwitch className="mt-6" /></aside>
+      <aside className="krama sticky top-0 hidden h-dvh overflow-y-auto bg-field px-4 py-6 text-field-ink lg:block">
+        <Logo className="mb-8 px-3" />
+        <NavList onField />
+        <button type="button" onClick={() => openWelcomeVideo()} className="mt-5 flex min-h-11 w-full items-center gap-3 rounded-xl px-3 font-semibold text-field-ink/90 transition-colors hover:bg-field-soft">
+          <CirclePlay className="size-5 text-saffron" aria-hidden />{t("Watch guide")}
+        </button>
+        <LanguageSwitch className="mt-5" />
+      </aside>
       <header className="flex items-center justify-between bg-field px-4 py-3 text-field-ink lg:hidden"><Logo /><LanguageSwitch /></header>
       <main id="main" tabIndex={-1} className="mx-auto w-full max-w-[1180px] px-4 pb-32 pt-8 outline-none sm:px-8 lg:px-10 lg:pb-16 lg:pt-10"><Outlet /></main>
       <nav aria-label={t("Quick links")} className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-5 border-t border-line bg-surface pb-[env(safe-area-inset-bottom)] lg:hidden">
@@ -73,9 +81,17 @@ export function Layout() {
         ))}
         <Dialog open={open} onOpenChange={setOpen}>
           <DialogTrigger className="flex min-h-16 flex-col items-center justify-center gap-0.5 text-[13px] font-semibold text-muted"><Menu className="size-6" aria-hidden />{t("More")}</DialogTrigger>
-          <DialogContent title={t("Menu")} side><div className="mt-6"><NavList onNavigate={() => setOpen(false)} /></div></DialogContent>
+          <DialogContent title={t("Menu")} side>
+            <div className="mt-6">
+              <NavList onNavigate={() => setOpen(false)} />
+              <button type="button" onClick={() => { setOpen(false); openWelcomeVideo(); }} className="mt-5 flex min-h-11 w-full items-center gap-3 rounded-xl px-3 font-semibold text-brand transition-colors hover:bg-soft">
+                <CirclePlay className="size-5" aria-hidden />{t("Watch guide")}
+              </button>
+            </div>
+          </DialogContent>
         </Dialog>
       </nav>
+      <WelcomeVideoModal />
     </div>
   );
 }

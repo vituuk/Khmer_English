@@ -58,6 +58,10 @@
 @utility flip-face { backface-visibility: hidden; -webkit-backface-visibility: hidden; }
 @keyframes pulse-ring { from { box-shadow: 0 0 0 0 color-mix(in srgb, var(--bad) 55%, transparent); } to { box-shadow: 0 0 0 18px transparent; } }
 @utility recording { animation: pulse-ring 1.2s ease-out infinite; }
+@keyframes scene-in { from { opacity: 0; transform: translateY(10px) scale(0.985); } to { opacity: 1; transform: translateY(0) scale(1); } }
+@utility video-scene-in { animation: scene-in 0.45s cubic-bezier(0.22, 1, 0.36, 1) both; }
+@keyframes eq-bar { 0%, 100% { transform: scaleY(0.35); } 50% { transform: scaleY(1); } }
+@utility eq-bar { animation: eq-bar 0.85s ease-in-out infinite; transform-origin: bottom; }
 /* Khmer stacks vowels and subscripts above and below the line, so it needs more height. */
 html[lang="km"] :is(h1, h2, h3) { line-height: 1.5; letter-spacing: 0; }
 html[lang="km"] h1 { font-size: 2.1rem; }
