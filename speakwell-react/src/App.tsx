@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { HashRouter, Route, Routes } from "react-router-dom";
 import { Layout } from "@/components/Layout";
+import { GuidePage } from "@/components/WelcomeVideo";
 import { Toaster } from "@/components/ui/toast";
 import { setLang } from "@/lib/i18n";
 import { LearnerProvider, useLearner } from "@/lib/store";
@@ -44,6 +45,7 @@ function Pages() {
         <Routes>
           <Route element={<Layout />}>
             <Route index element={<Dashboard />} />
+            <Route path="guide" element={<GuidePage />} />
             <Route path="levels" element={<Levels />} />
             <Route path="levels/:level" element={<Levels />} />
             <Route path="categories" element={<Categories />} />

@@ -1,11 +1,11 @@
 import { Check, CirclePlay, Flame, Play } from "lucide-react";
 import type { ReactNode } from "react";
-import { Link } from "react-router-dom";
+import { Link, Navigate } from "react-router-dom";
 import { LEVELS, isMarked, localDay, PLAN_STEPS, speakable } from "@/shared";
 import { Badge, Card, Progress } from "@/components/ui/basics";
 import { Button } from "@/components/ui/button";
 import { Conversation, Ipa, Khmer, LessonCard, LEVEL_ABOUT, LEVEL_NAMES, PlayButton } from "@/components/shared";
-import { openWelcomeVideo } from "@/components/WelcomeVideo";
+import { hasSeenGuide } from "@/components/WelcomeVideo";
 import { currentLesson, dailyWords, learnedIn, nextLesson, useActions, useLearner } from "@/lib/store";
 import { lessonSummary, t } from "@/lib/i18n";
 import { STEP } from "@/pages/Today";
@@ -17,6 +17,7 @@ const Stat = ({ to, name, value, children }: { to: string; name: string; value: 
 export function Dashboard() {
   const { content, state, settings, words, streak } = useLearner();
   const act = useActions();
+  if (!hasSeenGuide()) return <Navigate to="/guide" replace />;
   const today = state.activity[localDay()] ?? { words: 0, quizzes: 0, speaking: 0 };
   const daily = dailyWords(content, state);
   const hero = daily[0];
@@ -40,7 +41,7 @@ export function Dashboard() {
           <div>
             <h1 className="text-4xl font-extrabold leading-[1.06] tracking-tight sm:text-[46px]">{settings.name ? t("Ready to talk, {name}?", { name: settings.name }) : t("Ready to talk?")}</h1>
             <p className="mt-3 max-w-md text-lg text-field-ink/85">{goOn ? (current ? t('You\'re part way through "{title}".', { title: goOn.title }) : `${t('Start with "{title}".', { title: goOn.title })} ${lessonSummary(goOn)}`) : t("You've learned every lesson. Keep your words fresh with a review.")}</p>
-            <div className="mt-6 flex flex-wrap gap-3"><Button asChild size="lg" variant="accent"><Link to="/today"><Play className="fill-current" aria-hidden />{t(planDone === 4 ? "Today's plan is done" : planDone ? "Continue today's plan" : "Start today's plan")}</Link></Button><Button asChild size="lg" variant="ghost" className="text-field-ink hover:bg-field-soft"><Link to={goOn ? `/lessons/${goOn.slug}` : "/review"}>{t(goOn ? "Open the lesson" : "Review words")}</Link></Button><Button type="button" size="lg" variant="ghost" onClick={() => openWelcomeVideo()} className="text-field-ink hover:bg-field-soft"><CirclePlay aria-hidden />{t("Watch guide")}</Button></div>
+            <div className="mt-6 flex flex-wrap gap-3"><Button asChild size="lg" variant="accent"><Link to="/today"><Play className="fill-current" aria-hidden />{t(planDone === 4 ? "Today's plan is done" : planDone ? "Continue today's plan" : "Start today's plan")}</Link></Button><Button asChild size="lg" variant="ghost" className="text-field-ink hover:bg-field-soft"><Link to={goOn ? `/lessons/${goOn.slug}` : "/review"}>{t(goOn ? "Open the lesson" : "Review words")}</Link></Button><Button asChild size="lg" variant="ghost" className="text-field-ink hover:bg-field-soft"><Link to="/guide"><CirclePlay aria-hidden />{t("Watch guide")}</Link></Button></div>
             <ol className="mt-6 grid max-w-md grid-cols-2 gap-x-5 gap-y-2">{PLAN_STEPS.map((s) => { const [name, Icon] = STEP[s], ok = state.plan.day === localDay() && state.plan.done.includes(s); return <li key={s} className={cn("flex items-center gap-2", ok && "text-saffron")}>{ok ? <Check className="size-5 shrink-0" aria-label={t("Done")} /> : <Icon className="size-5 shrink-0" aria-hidden />}{t(name)}</li>; })}</ol>
             <div className="mt-8 max-w-md">
               <div className="mb-2 flex justify-between gap-4 font-semibold"><span>{t("Today's goal")}</span><span className="tabular-nums">{t("{n} of {total} words", { n: today.words, total: settings.dailyGoal })}</span></div>

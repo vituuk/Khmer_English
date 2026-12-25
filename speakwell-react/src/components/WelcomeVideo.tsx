@@ -3,9 +3,8 @@ import {
   Headphones, MessagesSquare, Pause, PenLine, Play, RotateCcw, ShieldCheck, Sparkles,
   SquareStack, Volume2, VolumeX,
 } from "lucide-react";
-import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { Dialog, DialogContent } from "@/components/ui/dialog";
 import { Button } from "@/components/ui/button";
 import { KM } from "@/lib/km";
 import { stopSpeaking } from "@/lib/speech";
@@ -13,7 +12,8 @@ import { useLearner } from "@/lib/store";
 import { cn, storage } from "@/lib/utils";
 import type { Language } from "@/shared";
 
-const SEEN_KEY = "speakwell.welcomeSeen.v2";
+const SEEN_KEY = "speakwell.welcomeSeen.v3";
+export const hasSeenGuide = () => Boolean(storage.get<boolean>(SEEN_KEY));
 
 function translate(lang: Language, en: string, vars?: Record<string, string | number>) {
   const s = lang === "km" ? KM[en] ?? en : en;
@@ -86,36 +86,6 @@ function sceneStart(index: number) {
 function formatTime(sec: number) {
   const s = Math.max(0, Math.floor(sec));
   return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
-}
-
-/* ---------- Module-level modal state ---------- */
-const isFirstVisit = typeof window !== "undefined" && !storage.get<boolean>(SEEN_KEY);
-let modalOpen = isFirstVisit;
-let savedScene = 0;
-let savedVoiceOn = true;
-let savedGuideLang: Language | null = isFirstVisit ? "km" : null;
-const subs = new Set<() => void>();
-const notify = () => subs.forEach((fn) => fn());
-
-export function openWelcomeVideo(lang?: Language) {
-  savedScene = 0;
-  savedVoiceOn = true;
-  savedGuideLang = lang ?? null;
-  modalOpen = true;
-  notify();
-}
-
-function setModalOpen(next: boolean) {
-  modalOpen = next;
-  if (!next) {
-    storage.set(SEEN_KEY, true);
-    stopSpeaking();
-  }
-  notify();
-}
-
-function useWelcomeOpen() {
-  return useSyncExternalStore((fn) => { subs.add(fn); return () => { subs.delete(fn); }; }, () => modalOpen);
 }
 
 /* ---------- Animated visual stage for each chapter ---------- */
@@ -364,18 +334,18 @@ function SceneVisual({ scene, progress, playing, t }: { scene: SceneDef["id"]; p
   );
 }
 
-/* ---------- Main Welcome Video Modal ---------- */
-export function WelcomeVideoModal() {
-  const open = useWelcomeOpen();
+/* ---------- Dedicated Watch Guide Page (/guide) ---------- */
+export function GuidePage() {
   const { settings } = useLearner();
   const navigate = useNavigate();
 
-  const [index, setIndex] = useState(() => savedScene);
+  const [index, setIndex] = useState(0);
   const [local, setLocal] = useState(0);
   const [playing, setPlaying] = useState(true);
   const [finished, setFinished] = useState(false);
-  const [guideLang, setGuideLang] = useState<Language>(() => savedGuideLang ?? settings.language);
-  const [voiceOn, setVoiceOn] = useState(() => savedVoiceOn);
+  // First visit defaults to Khmer (guide only); later visits follow the learner's site language.
+  const [guideLang, setGuideLang] = useState<Language>(() => (hasSeenGuide() ? settings.language : "km"));
+  const [voiceOn, setVoiceOn] = useState(true);
   const [autoplayBlocked, setAutoplayBlocked] = useState(false);
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const loadedTrack = useRef<string>("");
@@ -393,29 +363,17 @@ export function WelcomeVideoModal() {
     loadedTrack.current = "";
   }, []);
 
-  // Reset playback state when opened or closed.
+  // Mark guide as seen once opened, and clean up audio on leave.
   useEffect(() => {
-    if (open) {
-      stopSpeaking();
-      const initialLang = savedGuideLang ?? settings.language;
-      setIndex(savedScene);
-      setLocal(0);
-      setFinished(false);
-      setPlaying(true);
-      setGuideLang(initialLang);
-      setVoiceOn(savedVoiceOn);
-      setAutoplayBlocked(false);
-    } else {
-      stopAudio();
-    }
+    storage.set(SEEN_KEY, true);
+    stopSpeaking();
     return () => stopAudio();
-  }, [open, settings.language, stopAudio]);
+  }, [stopAudio]);
 
   const currentScene = SCENES[index];
 
   // Real MP3 audio playback synced to the current scene & language.
   useEffect(() => {
-    if (!open) return;
     if (!voiceOn || !playing || finished) {
       audioRef.current?.pause();
       return;
@@ -441,9 +399,7 @@ export function WelcomeVideoModal() {
     audio.onended = () => {
       loadedTrack.current = "";
       if (index + 1 < SCENES.length) {
-        const next = index + 1;
-        savedScene = next;
-        setIndex(next);
+        setIndex(index + 1);
         setLocal(0);
       } else {
         setLocal(1);
@@ -460,11 +416,29 @@ export function WelcomeVideoModal() {
         setAutoplayBlocked(true);
       });
     }
-  }, [open, voiceOn, playing, finished, index, guideLang, settings.rate]);
+  }, [voiceOn, playing, finished, index, guideLang, settings.rate]);
+
+  // If browser blocked initial autoplay, unlock audio on the learner's very first tap/key anywhere.
+  useEffect(() => {
+    if (!autoplayBlocked || !voiceOn || !playing) return;
+    const resume = () => {
+      setAutoplayBlocked(false);
+      if (audioRef.current) {
+        audioRef.current.currentTime = 0;
+        void audioRef.current.play();
+      }
+    };
+    window.addEventListener("pointerdown", resume, { once: true });
+    window.addEventListener("keydown", resume, { once: true });
+    return () => {
+      window.removeEventListener("pointerdown", resume);
+      window.removeEventListener("keydown", resume);
+    };
+  }, [autoplayBlocked, voiceOn, playing]);
 
   // Fallback timer clock when muted or waiting for autoplay unlock.
   useEffect(() => {
-    if (!open || !playing || finished || (voiceOn && !autoplayBlocked)) return;
+    if (!playing || finished || (voiceOn && !autoplayBlocked)) return;
     let raf = 0;
     let prev = performance.now();
     const dur = SCENES[index].duration;
@@ -475,9 +449,7 @@ export function WelcomeVideoModal() {
         const next = curr + dt / dur;
         if (next >= 1) {
           if (index + 1 < SCENES.length) {
-            const nextIdx = index + 1;
-            savedScene = nextIdx;
-            setIndex(nextIdx);
+            setIndex(index + 1);
             return 0;
           }
           setFinished(true);
@@ -490,14 +462,13 @@ export function WelcomeVideoModal() {
     };
     raf = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(raf);
-  }, [open, playing, finished, voiceOn, autoplayBlocked, index]);
+  }, [playing, finished, voiceOn, autoplayBlocked, index]);
 
   const time = sceneStart(index) + local * currentScene.duration;
 
   const jumpTo = useCallback((sceneIndex: number) => {
     const clamped = Math.max(0, Math.min(SCENES.length - 1, sceneIndex));
     stopAudio();
-    savedScene = clamped;
     setIndex(clamped);
     setLocal(0);
     setFinished(false);
@@ -520,7 +491,6 @@ export function WelcomeVideoModal() {
 
   const unlockAudio = useCallback((e: React.MouseEvent) => {
     e.stopPropagation();
-    savedVoiceOn = true;
     setVoiceOn(true);
     setAutoplayBlocked(false);
     if (audioRef.current) {
@@ -531,21 +501,17 @@ export function WelcomeVideoModal() {
 
   const selectGuideLanguage = useCallback((lang: Language) => {
     stopAudio();
-    savedGuideLang = lang;
-    savedVoiceOn = true;
-    savedScene = index;
     setGuideLang(lang);
     setVoiceOn(true);
     setAutoplayBlocked(false);
     setFinished(false);
     setPlaying(true);
     setLocal(0);
-  }, [index, stopAudio]);
+  }, [stopAudio]);
 
   const toggleVoice = useCallback(() => {
     setVoiceOn((v) => {
       const next = !v;
-      savedVoiceOn = next;
       if (!next) {
         stopAudio();
         setAutoplayBlocked(false);
@@ -557,41 +523,39 @@ export function WelcomeVideoModal() {
   }, [stopAudio]);
 
   const go = (path: string) => {
-    setModalOpen(false);
+    stopAudio();
     navigate(path);
   };
 
   return (
-    <Dialog open={open} onOpenChange={setModalOpen}>
-      <DialogContent
-        title={t("How SpeakWell works")}
-        description={t("A 1-minute guided tour for new learners.")}
-        className="w-[min(54rem,calc(100vw-1.5rem))] p-4 sm:p-6"
-      >
-        {/* Two guide options: Watch in Khmer or English (guide only; site stays normal) */}
-        <div lang={guideLang}>
-        <div className="mt-3 flex flex-wrap items-center justify-between gap-2">
-          <p className="text-sm font-semibold text-muted">
-            {t("Step {n} of {total}", { n: index + 1, total: SCENES.length })}: <span className="text-ink">{t(currentScene.title)}</span>
-          </p>
-          <div role="group" aria-label={t("Watch guide language")} className="flex items-center gap-1.5">
-            <span className="text-xs font-semibold text-muted">{t("Watch in")}:</span>
-            <div className="flex rounded-xl bg-soft p-1">
-              {(["km", "en"] as const).map((l) => (
-                <button
-                  key={l}
-                  type="button"
-                  lang={l}
-                  aria-pressed={guideLang === l}
-                  onClick={() => selectGuideLanguage(l)}
-                  className="min-h-8 rounded-lg px-3 text-xs font-semibold text-muted transition-colors aria-pressed:bg-brand aria-pressed:text-brand-ink"
-                >
-                  {l === "km" ? "ខ្មែរ" : "English"}
-                </button>
-              ))}
-            </div>
+    <div lang={guideLang} className="mx-auto max-w-4xl">
+      <div className="flex flex-wrap items-start justify-between gap-4">
+        <div>
+          <h1 className="text-3xl font-extrabold tracking-tight sm:text-4xl">{t("How SpeakWell works")}</h1>
+          <p className="mt-1.5 text-muted">{t("A 1-minute guided tour for new learners.")}</p>
+        </div>
+        <div role="group" aria-label={t("Watch guide language")} className="flex items-center gap-1.5">
+          <span className="text-xs font-semibold text-muted">{t("Watch in")}:</span>
+          <div className="flex rounded-xl bg-soft p-1">
+            {(["km", "en"] as const).map((l) => (
+              <button
+                key={l}
+                type="button"
+                lang={l}
+                aria-pressed={guideLang === l}
+                onClick={() => selectGuideLanguage(l)}
+                className="min-h-9 rounded-lg px-3.5 text-sm font-semibold text-muted transition-colors aria-pressed:bg-brand aria-pressed:text-brand-ink"
+              >
+                {l === "km" ? "ខ្មែរ" : "English"}
+              </button>
+            ))}
           </div>
         </div>
+      </div>
+
+      <p className="mt-5 text-sm font-semibold text-muted">
+        {t("Step {n} of {total}", { n: index + 1, total: SCENES.length })}: <span className="text-ink">{t(currentScene.title)}</span>
+      </p>
 
         {/* 16:9 Animated Video Stage */}
         <div
@@ -720,12 +684,10 @@ export function WelcomeVideoModal() {
               {t("Take the level test")}
             </Button>
           </div>
-          <Button type="button" variant="ghost" onClick={() => setModalOpen(false)}>
+          <Button type="button" variant="ghost" onClick={() => go("/")}>
             {t("Start exploring")}
           </Button>
         </div>
-        </div>
-      </DialogContent>
-    </Dialog>
+      </div>
   );
 }

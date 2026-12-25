@@ -3,7 +3,6 @@ import { useEffect, useState } from "react";
 import { NavLink, Outlet, useLocation } from "react-router-dom";
 import { isDue } from "@/shared";
 import { Dialog, DialogContent, DialogTrigger } from "@/components/ui/dialog";
-import { openWelcomeVideo, WelcomeVideoModal } from "@/components/WelcomeVideo";
 import { ACTIVITIES } from "@/pages/Practise";
 import { stopSpeaking } from "@/lib/speech";
 import { useActions, useLearner } from "@/lib/store";
@@ -68,9 +67,9 @@ export function Layout() {
       <aside className="krama sticky top-0 hidden h-dvh overflow-y-auto bg-field px-4 py-6 text-field-ink lg:block">
         <Logo className="mb-8 px-3" />
         <NavList onField />
-        <button type="button" onClick={() => openWelcomeVideo()} className="mt-5 flex min-h-11 w-full items-center gap-3 rounded-xl px-3 font-semibold text-field-ink/90 transition-colors hover:bg-field-soft">
+        <NavLink to="/guide" className={({ isActive }) => cn("mt-5 flex min-h-11 w-full items-center gap-3 rounded-xl px-3 font-semibold transition-colors", isActive ? "bg-white text-[#6d1440]" : "text-field-ink/90 hover:bg-field-soft")}>
           <CirclePlay className="size-5 text-saffron" aria-hidden />{t("Watch guide")}
-        </button>
+        </NavLink>
         <LanguageSwitch className="mt-5" />
       </aside>
       <header className="flex items-center justify-between bg-field px-4 py-3 text-field-ink lg:hidden"><Logo /><LanguageSwitch /></header>
@@ -84,14 +83,13 @@ export function Layout() {
           <DialogContent title={t("Menu")} side>
             <div className="mt-6">
               <NavList onNavigate={() => setOpen(false)} />
-              <button type="button" onClick={() => { setOpen(false); openWelcomeVideo(); }} className="mt-5 flex min-h-11 w-full items-center gap-3 rounded-xl px-3 font-semibold text-brand transition-colors hover:bg-soft">
+              <NavLink to="/guide" onClick={() => setOpen(false)} className={({ isActive }) => cn("mt-5 flex min-h-11 w-full items-center gap-3 rounded-xl px-3 font-semibold transition-colors", isActive ? "bg-lotus text-lotus-ink" : "text-brand hover:bg-soft")}>
                 <CirclePlay className="size-5" aria-hidden />{t("Watch guide")}
-              </button>
+              </NavLink>
             </div>
           </DialogContent>
         </Dialog>
       </nav>
-      <WelcomeVideoModal />
     </div>
   );
 }
