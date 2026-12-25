@@ -92,17 +92,17 @@ function formatTime(sec: number) {
 function SceneVisual({ scene, progress, playing, t }: { scene: SceneDef["id"]; progress: number; playing: boolean; t: (en: string, vars?: Record<string, string | number>) => string }) {
   if (scene === "welcome") {
     return (
-      <div key="welcome" className="video-scene-in flex h-full flex-col items-center justify-center px-4 text-center">
-        <div className="mb-3 flex items-center gap-3">
-          <span className="grid size-14 place-items-center rounded-2xl bg-saffron text-saffron-ink shadow-lg">
-            <Sparkles className="size-7" aria-hidden />
+      <div key="welcome" className="video-scene-in flex h-full flex-col items-center justify-center px-3 text-center sm:px-4">
+        <div className="mb-3 flex items-center gap-2.5 sm:gap-3">
+          <span className="grid size-11 shrink-0 place-items-center rounded-2xl bg-saffron text-saffron-ink shadow-lg sm:size-14">
+            <Sparkles className="size-6 sm:size-7" aria-hidden />
           </span>
-          <div className="text-left">
-            <p className="text-2xl font-extrabold tracking-tight text-white sm:text-3xl">SpeakWell</p>
-            <p className="text-sm text-field-ink/80">{t("English for Khmer speakers")}</p>
+          <div className="min-w-0 text-left">
+            <p className="text-xl font-extrabold tracking-tight text-white sm:text-3xl">SpeakWell</p>
+            <p className="text-xs text-field-ink/85 sm:text-sm">{t("English for Khmer speakers")}</p>
           </div>
         </div>
-        <div className="mt-3 grid w-full max-w-md grid-cols-3 gap-2.5 text-center">
+        <div className="mt-2 grid w-full max-w-md grid-cols-3 gap-2 text-center sm:mt-3 sm:gap-2.5">
           {[
             ["5", t("Levels")],
             ["48", t("Lessons")],
@@ -111,16 +111,16 @@ function SceneVisual({ scene, progress, playing, t }: { scene: SceneDef["id"]; p
             <div
               key={label}
               className={cn(
-                "rounded-xl border border-white/15 bg-white/10 px-3 py-2.5 backdrop-blur-sm transition-all duration-500",
+                "rounded-xl border border-white/15 bg-white/10 px-2 py-2 backdrop-blur-sm transition-all duration-500 sm:px-3 sm:py-2.5",
                 progress > i * 0.18 ? "translate-y-0 opacity-100" : "translate-y-2 opacity-40",
               )}
             >
-              <p className="text-xl font-extrabold text-saffron sm:text-2xl">{num}</p>
-              <p className="text-xs font-semibold text-white/90 sm:text-sm">{label}</p>
+              <p className="text-lg font-extrabold text-saffron sm:text-2xl">{num}</p>
+              <p className="text-[11px] font-semibold leading-snug text-white/90 sm:text-sm">{label}</p>
             </div>
           ))}
         </div>
-        <div className="mt-4 inline-flex items-center gap-2 rounded-full bg-black/30 px-4 py-1.5 text-xs font-semibold text-white/90 sm:text-sm">
+        <div className="mt-3 inline-flex items-center gap-2 rounded-full bg-black/30 px-3.5 py-1.5 text-xs font-semibold text-white/90 sm:mt-4 sm:px-4 sm:text-sm">
           <span className={cn("rounded-full px-2.5 py-0.5 transition-colors", progress < 0.5 ? "bg-white text-[#6d1440]" : "text-white/80")}>English</span>
           <span aria-hidden>↔</span>
           <span lang="km" className={cn("rounded-full px-2.5 py-0.5 transition-colors", progress >= 0.5 ? "bg-white text-[#6d1440]" : "text-white/80")}>ភាសាខ្មែរ</span>
@@ -258,8 +258,8 @@ function SceneVisual({ scene, progress, playing, t }: { scene: SceneDef["id"]; p
     ];
     const activeIdx = Math.min(items.length - 1, Math.floor(progress * 6));
     return (
-      <div key="practise" className="video-scene-in flex h-full flex-col items-center justify-center px-4">
-        <div className="grid w-full max-w-lg grid-cols-3 gap-2.5">
+      <div key="practise" className="video-scene-in flex h-full flex-col items-center justify-center px-3 sm:px-4">
+        <div className="grid w-full max-w-lg grid-cols-2 gap-2 sm:grid-cols-3 sm:gap-2.5">
           {items.map((item, i) => {
             const Icon = item.icon;
             const active = i === activeIdx;
@@ -267,11 +267,11 @@ function SceneVisual({ scene, progress, playing, t }: { scene: SceneDef["id"]; p
               <div
                 key={item.name}
                 className={cn(
-                  "flex items-center gap-2.5 rounded-xl border px-3 py-3 transition-all duration-300",
+                  "flex items-center gap-2 rounded-xl border px-2.5 py-2.5 transition-all duration-300 sm:gap-2.5 sm:px-3 sm:py-3",
                   active ? "scale-[1.03] border-saffron bg-saffron text-saffron-ink shadow-lg" : "border-white/15 bg-white/10 text-white",
                 )}
               >
-                <Icon className="size-5 shrink-0" aria-hidden />
+                <Icon className="size-4 shrink-0 sm:size-5" aria-hidden />
                 <span className="truncate text-xs font-bold sm:text-sm">{t(item.name)}</span>
               </div>
             );
@@ -489,16 +489,6 @@ export function GuidePage() {
     setPlaying((p) => !p);
   }, [finished, autoplayBlocked, voiceOn, jumpTo]);
 
-  const unlockAudio = useCallback((e: React.MouseEvent) => {
-    e.stopPropagation();
-    setVoiceOn(true);
-    setAutoplayBlocked(false);
-    if (audioRef.current) {
-      audioRef.current.currentTime = 0;
-      void audioRef.current.play();
-    }
-  }, []);
-
   const selectGuideLanguage = useCallback((lang: Language) => {
     stopAudio();
     setGuideLang(lang);
@@ -557,7 +547,7 @@ export function GuidePage() {
         {t("Step {n} of {total}", { n: index + 1, total: SCENES.length })}: <span className="text-ink">{t(currentScene.title)}</span>
       </p>
 
-        {/* 16:9 Animated Video Stage */}
+        {/* Responsive Animated Video Stage (auto-height on phones, 16:9 on tablet/desktop) */}
         <div
           role="button"
           tabIndex={0}
@@ -568,44 +558,30 @@ export function GuidePage() {
             if (e.key === "ArrowRight") { e.preventDefault(); jumpTo(index + 1); }
             if (e.key === "ArrowLeft") { e.preventDefault(); jumpTo(index - 1); }
           }}
-          className="krama relative mt-3 flex aspect-[16/10] w-full flex-col justify-between overflow-hidden rounded-2xl bg-field text-field-ink shadow-inner select-none sm:aspect-video"
+          className="krama relative mt-3 flex min-h-[24rem] w-full flex-col justify-between overflow-hidden rounded-2xl bg-field text-field-ink shadow-inner select-none sm:aspect-video sm:min-h-0"
         >
           {/* Top overlay badge */}
-          <div className="flex items-center justify-between px-4 pt-3 text-xs font-semibold text-white/85">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-black/30 px-3 py-1">
+          <div className="flex shrink-0 flex-wrap items-center justify-between gap-2 px-3 pt-3 text-xs font-semibold text-white/85 sm:px-4">
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-black/35 px-3 py-1">
               <span className={cn("size-2 rounded-full", playing ? "bg-saffron animate-pulse" : "bg-white/50")} />
               {playing ? t("Playing guide") : finished ? t("Finished") : t("Paused")}
             </span>
-            <span className="rounded-full bg-black/30 px-2.5 py-1 tabular-nums">
+            <span className="rounded-full bg-black/35 px-2.5 py-1 tabular-nums">
               {formatTime(time)} / {formatTime(TOTAL_SECONDS)}
             </span>
           </div>
 
           {/* Center animated scene */}
-          <div className="min-h-0 flex-1 py-2">
+          <div className="flex flex-1 flex-col justify-center py-4 sm:min-h-0 sm:py-2">
             <SceneVisual scene={currentScene.id} progress={local} playing={playing} t={t} />
           </div>
 
           {/* Subtitle / Caption bar */}
-          <div className="bg-gradient-to-t from-black/80 via-black/60 to-transparent px-4 pb-3.5 pt-5 text-center">
-            <p className="mx-auto max-w-2xl text-sm font-medium leading-relaxed text-white sm:text-[15px]">
+          <div className="shrink-0 bg-black/55 px-3.5 py-3 text-center sm:bg-gradient-to-t sm:from-black/80 sm:via-black/60 sm:to-transparent sm:px-4 sm:pb-3.5 sm:pt-5">
+            <p className="mx-auto max-w-2xl text-[13px] font-medium leading-relaxed text-white sm:text-[15px]">
               {t(currentScene.caption)}
             </p>
           </div>
-
-          {/* Autoplay blocked overlay: one tap unlocks sound */}
-          {playing && autoplayBlocked && voiceOn && (
-            <div className="absolute inset-x-0 top-12 flex justify-center">
-              <button
-                type="button"
-                onClick={unlockAudio}
-                className="inline-flex items-center gap-2 rounded-full bg-saffron px-4 py-2 text-sm font-bold text-saffron-ink shadow-xl transition-transform hover:scale-105"
-              >
-                <Volume2 className="size-4" aria-hidden />
-                {t("Tap to hear sound")}
-              </button>
-            </div>
-          )}
 
           {/* Center play/replay overlay when paused */}
           {!playing && (
