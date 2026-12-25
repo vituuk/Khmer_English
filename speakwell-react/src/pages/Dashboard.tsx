@@ -1,4 +1,4 @@
-import { Check, CirclePlay, Flame, Play } from "lucide-react";
+import { BookOpen, Check, CirclePlay, Flame, Play } from "lucide-react";
 import type { ReactNode } from "react";
 import { Link, Navigate } from "react-router-dom";
 import { LEVELS, isMarked, localDay, PLAN_STEPS, speakable } from "@/shared";
@@ -36,23 +36,51 @@ export function Dashboard() {
 
   return (
     <>
-      <section className="krama -mx-4 -mt-8 overflow-hidden bg-field px-4 pb-9 pt-9 text-field-ink sm:-mx-8 sm:px-8 lg:mx-0 lg:mt-0 lg:rounded-3xl lg:p-10">
-        <div className="grid items-center gap-9 xl:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)]">
+      <section className="krama -mx-4 -mt-8 overflow-hidden bg-field px-4 pb-8 pt-7 text-field-ink sm:-mx-8 sm:px-8 sm:pb-9 sm:pt-9 lg:mx-0 lg:mt-0 lg:rounded-3xl lg:p-10">
+        <div className="grid items-center gap-8 xl:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)] xl:gap-10">
           <div>
-            <h1 className="text-4xl font-extrabold leading-[1.06] tracking-tight sm:text-[46px]">{settings.name ? t("Ready to talk, {name}?", { name: settings.name }) : t("Ready to talk?")}</h1>
-            <p className="mt-3 max-w-md text-lg text-field-ink/85">{goOn ? (current ? t('You\'re part way through "{title}".', { title: goOn.title }) : `${t('Start with "{title}".', { title: goOn.title })} ${lessonSummary(goOn)}`) : t("You've learned every lesson. Keep your words fresh with a review.")}</p>
-            <div className="mt-6 flex flex-wrap gap-3"><Button asChild size="lg" variant="accent"><Link to="/today"><Play className="fill-current" aria-hidden />{t(planDone === 4 ? "Today's plan is done" : planDone ? "Continue today's plan" : "Start today's plan")}</Link></Button><Button asChild size="lg" variant="ghost" className="text-field-ink hover:bg-field-soft"><Link to={goOn ? `/lessons/${goOn.slug}` : "/review"}>{t(goOn ? "Open the lesson" : "Review words")}</Link></Button><Button asChild size="lg" variant="ghost" className="text-field-ink hover:bg-field-soft"><Link to="/guide"><CirclePlay aria-hidden />{t("Watch guide")}</Link></Button></div>
-            <ol className="mt-6 grid max-w-md grid-cols-2 gap-x-5 gap-y-2">{PLAN_STEPS.map((s) => { const [name, Icon] = STEP[s], ok = state.plan.day === localDay() && state.plan.done.includes(s); return <li key={s} className={cn("flex items-center gap-2", ok && "text-saffron")}>{ok ? <Check className="size-5 shrink-0" aria-label={t("Done")} /> : <Icon className="size-5 shrink-0" aria-hidden />}{t(name)}</li>; })}</ol>
-            <div className="mt-8 max-w-md">
-              <div className="mb-2 flex justify-between gap-4 font-semibold"><span>{t("Today's goal")}</span><span className="tabular-nums">{t("{n} of {total} words", { n: today.words, total: settings.dailyGoal })}</span></div>
+            <h1 className="text-4xl font-extrabold leading-[1.08] tracking-tight sm:text-[46px]">{settings.name ? t("Ready to talk, {name}?", { name: settings.name }) : t("Ready to talk?")}</h1>
+            <p className="mt-3 max-w-md text-base leading-relaxed text-field-ink/85 sm:text-lg">{goOn ? (current ? t('You\'re part way through "{title}".', { title: goOn.title }) : `${t('Start with "{title}".', { title: goOn.title })} ${lessonSummary(goOn)}`) : t("You've learned every lesson. Keep your words fresh with a review.")}</p>
+
+            {/* Primary CTA + clean side-by-side secondary action buttons */}
+            <div className="mt-5 max-w-md space-y-2.5">
+              <Button asChild size="lg" variant="accent" className="w-full justify-center shadow-md sm:w-auto">
+                <Link to="/today"><Play className="fill-current" aria-hidden />{t(planDone === 4 ? "Today's plan is done" : planDone ? "Continue today's plan" : "Start today's plan")}</Link>
+              </Button>
+              <div className="grid grid-cols-2 gap-2.5 sm:flex sm:flex-wrap">
+                <Button asChild size="default" variant="ghost" className="min-h-11 justify-center border border-white/25 bg-white/10 px-3 text-sm font-semibold text-field-ink hover:bg-white/20 sm:px-4 sm:text-[15px]">
+                  <Link to={goOn ? `/lessons/${goOn.slug}` : "/review"}><BookOpen className="size-4 shrink-0" aria-hidden /><span className="truncate">{t(goOn ? "Open the lesson" : "Review words")}</span></Link>
+                </Button>
+                <Button asChild size="default" variant="ghost" className="min-h-11 justify-center border border-white/25 bg-white/10 px-3 text-sm font-semibold text-field-ink hover:bg-white/20 sm:px-4 sm:text-[15px]">
+                  <Link to="/guide"><CirclePlay className="size-4 shrink-0 text-saffron" aria-hidden /><span className="truncate">{t("Watch guide")}</span></Link>
+                </Button>
+              </div>
+            </div>
+
+            {/* 4-step daily checklist inside a clean subtle panel */}
+            <ol className="mt-5 grid max-w-md grid-cols-2 gap-x-4 gap-y-2.5 rounded-2xl border border-white/15 bg-black/20 p-3.5 text-sm sm:p-4 sm:text-[15px]">
+              {PLAN_STEPS.map((s) => {
+                const [name, Icon] = STEP[s], ok = state.plan.day === localDay() && state.plan.done.includes(s);
+                return (
+                  <li key={s} className={cn("flex items-start gap-2 leading-snug", ok && "text-saffron")}>
+                    {ok ? <Check className="mt-0.5 size-4 shrink-0 sm:size-5" aria-label={t("Done")} /> : <Icon className="mt-0.5 size-4 shrink-0 text-field-ink/80 sm:size-5" aria-hidden />}
+                    <span>{t(name)}</span>
+                  </li>
+                );
+              })}
+            </ol>
+
+            {/* Today's goal progress */}
+            <div className="mt-5 max-w-md">
+              <div className="mb-2 flex justify-between gap-4 text-sm font-semibold sm:text-base"><span>{t("Today's goal")}</span><span className="tabular-nums text-saffron">{t("{n} of {total} words", { n: today.words, total: settings.dailyGoal })}</span></div>
               <Progress onField value={Math.min(100, percent(today.words, settings.dailyGoal))} label={t("Today's goal")} />
             </div>
           </div>
-          <div>
+          <div className="rounded-2xl border border-white/15 bg-black/15 p-4 sm:p-5">
             <Conversation lines={hero.conversation} onField large />
-            <div className="mt-5 flex items-center gap-3">
+            <div className="mt-4 flex items-center gap-3 border-t border-white/15 pt-4">
               <PlayButton id="hero" variant="accent" text={hero.conversation.map((l) => l.text)} label={t("Play conversation")} />
-              <p className="min-w-0"><Link to={`/lessons/${hero.id.split("--")[0]}#${hero.id}`} className="text-xl font-bold underline decoration-2 underline-offset-4">{hero.term}</Link> <Ipa className="text-field-ink/80">{hero.ipa}</Ipa><br /><Khmer>{hero.khmer}</Khmer></p>
+              <p className="min-w-0 leading-snug"><Link to={`/lessons/${hero.id.split("--")[0]}#${hero.id}`} className="text-lg font-bold underline decoration-2 underline-offset-4 sm:text-xl">{hero.term}</Link> <Ipa className="text-sm text-field-ink/80">{hero.ipa}</Ipa><br /><Khmer className="text-sm text-field-ink/90 sm:text-base">{hero.khmer}</Khmer></p>
             </div>
           </div>
         </div>
